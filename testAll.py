@@ -1,20 +1,15 @@
 import tran2dto3d
 
-# danjia_dir = r"D:\SanWei\Danjia\J1"
-# danjia_dir = r"D:\SanWei\Danjia\J3"
-# danjia_dir = r"D:\SanWei\Danjia\J4"
-# danjia_dir = r"D:\SanWei\Danjia\Z1"
-# danjia_dir = r"D:\SanWei\Danjia\T7833"
-# danjia_dir = r"D:\SanWei\Danjia\7837"
-danjia_dir = r"D:\SanWei\Danjia\781"
 
-# tashen_dir = r"D:\SanWei\TaShen\output\J1"
-# tashen_dir = r"D:\SanWei\TaShen\output\J3"
-# tashen_dir = r"D:\SanWei\TaShen\output\J4"
-# tashen_dir = r"D:\SanWei\TaShen\output\Z1"
-# tashen_dir = r"D:\SanWei\TaShen\output\T7833"
-# tashen_dir = r"D:\SanWei\TaShen\output\7837"
-tashen_dir = r"D:\SanWei\TaShen\output\781"
+danjia_dir = r"D:\SanWei\zuobiao\Danjia\781"
+tashen_dir = r"D:\SanWei\zuobiao\TaShen\781"
+
+# danjia_dir = r"D:\SanWei\zuobiao\Danjia\T7833"
+# tashen_dir = r"D:\SanWei\zuobiao\TaShen\T7833"
+
+# danjia_dir = r"D:\SanWei\zuobiao\Danjia\7837"
+# tashen_dir = r"D:\SanWei\zuobiao\TaShen\7837"
+
 project_path = r"D:\SanWei\project_path"
 savepath_ui = r"D:\SanWei\project_path\savepath_ui"
 
