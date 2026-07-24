@@ -733,22 +733,33 @@ def plan_top_span(
     front_support_models: List[Line], right_support_models: List[Line],
     front_horizontal: CoordDict, right_horizontal: CoordDict,
     length_mode: str = "min",            # "min" | "mean" | "front" | "right"
-    pair_mode: str = "extreme"
+    pair_mode: str = "extreme",
+    top_tolerance_ratio: float = 0.05,
+    top_tolerance_abs: float = 50.0,
 ):
     """Determine a common top elevation and matching top widths for both views."""
     if not front_support_models or not right_support_models:
         return None
 
-    def _highest_y(view_h: CoordDict):
+    def _highest_y(view_h: CoordDict, support_models: List[Line]):
         if not view_h: return None
         k = _highest_horizontal_key(view_h)
         if k is None: return None
         seg = view_h[k]
-        return (seg[0][1] + seg[1][1]) / 2.0
+        y_value = (seg[0][1] + seg[1][1]) / 2.0
+        support_top = min(model.ymin for model in support_models)
+        support_bottom = max(model.ymax for model in support_models)
+        tolerance = max(
+            float(top_tolerance_abs),
+            (support_bottom - support_top) * float(top_tolerance_ratio),
+        )
+        if abs(y_value - support_top) > tolerance:
+            return None
+        return y_value
 
     y_candidates = []
-    yf = _highest_y(front_horizontal)
-    yr = _highest_y(right_horizontal)
+    yf = _highest_y(front_horizontal, front_support_models)
+    yr = _highest_y(right_horizontal, right_support_models)
     if yf is not None: y_candidates.append(yf)
     if yr is not None: y_candidates.append(yr)
     if not y_candidates:
@@ -1006,7 +1017,9 @@ def enforce_symmetry(support_orig: CoordDict,
 # Top-span alignment
 # ================================
 def align_to_top(support: CoordDict,
-                                     horizontal: CoordDict) -> CoordDict:
+                 horizontal: CoordDict,
+                 top_tolerance_ratio: float = 0.05,
+                 top_tolerance_abs: float = 50.0) -> CoordDict:
     """Align the support system to the selected top horizontal member."""
     if not support or not horizontal:
         return support
@@ -1021,6 +1034,15 @@ def align_to_top(support: CoordDict,
         return support
 
     y_top_target = (horizontal[top_key][0][1] + horizontal[top_key][1][1]) / 2.0
+    support_ys = [point[1] for segment in support.values() for point in segment]
+    support_top = min(support_ys)
+    support_bottom = max(support_ys)
+    tolerance = max(
+        float(top_tolerance_abs),
+        (support_bottom - support_top) * float(top_tolerance_ratio),
+    )
+    if abs(y_top_target - support_top) > tolerance:
+        return support
 
     new_support = {}
     for gid, seg in support.items():
@@ -1766,11 +1788,24 @@ def _top_bottom(p1: Point3D, p2: Point3D) -> Tuple[Point3D, Point3D]:
         return p1, p2
     return p2, p1
 
-def _closest_id(pt: Point3D, known: Dict[str, Point3D], eps=1e-6) -> str:
-    for k, v in known.items():
-        if _dist3(pt, v) <= eps:
-            return k
-    return ""
+def _closest_id(
+    pt: Point3D,
+    known: Dict[str, Point3D],
+    eps: float = 1e-6,
+    excluded_ids: Optional[Set[str]] = None,
+) -> str:
+    """Return the nearest eligible node within ``eps``."""
+    excluded = excluded_ids or set()
+    best_id = ""
+    best_distance = float("inf")
+    for node_id, node_point in known.items():
+        if node_id in excluded:
+            continue
+        distance = _dist3(pt, node_point)
+        if distance <= eps and distance < best_distance:
+            best_id = node_id
+            best_distance = distance
+    return best_id
 
 
 def _reference_value(node_id: str) -> str:
@@ -1793,6 +1828,15 @@ def _reference_node_values(pt: Point3D, ref_ids: Tuple[str, str], ref_seg: List[
             real_axis = 2
     else:
         real_axis = 2
+
+    span = ref_seg[1][real_axis] - ref_seg[0][real_axis]
+    if abs(span) <= 1e-8:
+        raise ValueError(f"reference member {ref_ids} has no usable coordinate span")
+    ratio = (pt[real_axis] - ref_seg[0][real_axis]) / span
+    if ratio < -1e-6 or ratio > 1.0 + 1e-6:
+        raise ValueError(
+            f"reference node lies outside host member {ref_ids}: t={ratio:.6f}"
+        )
 
     ref_iter = iter((_reference_value(ref_ids[0]), _reference_value(ref_ids[1])))
     values: Dict[str, object] = {}
@@ -1833,6 +1877,8 @@ def generate_outputs(final_coords_map: Dict[str, List[Point3D]], all_models_data
         def _tier_for(view_tag: str, member_id: str) -> str:
             tiers = reference_tiers.get(view_tag) or {}
             member_id = str(member_id)
+            if member_id in (tiers.get("unresolved") or set()):
+                return "free_joint"
             if member_id in (tiers.get("tier2") or set()):
                 return "tier2"
             if member_id in (tiers.get("tier3") or set()):
@@ -1854,7 +1900,9 @@ def generate_outputs(final_coords_map: Dict[str, List[Point3D]], all_models_data
             endpoint_index: int,
             force_real: bool = False,
         ) -> None:
-            if force_real or _tier_for(view_tag, str(member_id)) == "tier1":
+            tier = _tier_for(view_tag, str(member_id))
+            host = _host_for_endpoint(view_tag, str(member_id), endpoint_index)
+            if force_real or tier == "tier1" or not host:
                 jiedian.append({
                     "node_id": node_id,
                     "node_type": 11,
@@ -1864,29 +1912,23 @@ def generate_outputs(final_coords_map: Dict[str, List[Point3D]], all_models_data
                     "symmetry_type": 4,
                 })
             else:
-                host = _host_for_endpoint(view_tag, str(member_id), endpoint_index) or {}
                 host_key = (view_tag, str(host.get("host", "")))
                 ref_ids = member_nodes.get(host_key)
                 ref_seg = member_points.get(host_key)
                 if not ref_ids or not ref_seg:
-                    jiedian.append({
-                        "node_id": node_id,
-                        "node_type": 11,
-                        "X": round(pt[0], 3),
-                        "Y": round(pt[1], 3),
-                        "Z": round(pt[2], 3),
-                        "symmetry_type": 4,
-                    })
-                else:
-                    values = _reference_node_values(pt, ref_ids, list(ref_seg))
-                    jiedian.append({
-                        "node_id": node_id,
-                        "node_type": 12,
-                        "X": values["X"],
-                        "Y": values["Y"],
-                        "Z": values["Z"],
-                        "symmetry_type": 4,
-                    })
+                    raise ValueError(
+                        f"member {view_tag}_{member_id} references host "
+                        f"{host_key[1]!r} before that host is available"
+                    )
+                values = _reference_node_values(pt, ref_ids, list(ref_seg))
+                jiedian.append({
+                    "node_id": node_id,
+                    "node_type": 12,
+                    "X": values["X"],
+                    "Y": values["Y"],
+                    "Z": values["Z"],
+                    "symmetry_type": 4,
+                })
 
             known_nodes[node_id] = pt
             known_nodes[_plus_suffix(node_id, +1)] = _sym_pt(pt, 1)
@@ -1951,13 +1993,19 @@ def generate_outputs(final_coords_map: Dict[str, List[Point3D]], all_models_data
             sid20_other = f"{node_id_base(sid)}20"
             
             reuse_top = _closest_id(topP_other, known_nodes, eps=EPS)
-            reuse_bot = _closest_id(botP_other, known_nodes, eps=EPS)
             
             if not reuse_top:
                 _register_node(sid10_other, topP_other, "F", str(sid), 0)
                 node1_id = sid10_other
             else:
                 node1_id = reuse_top
+
+            reuse_bot = _closest_id(
+                botP_other,
+                known_nodes,
+                eps=EPS,
+                excluded_ids={node1_id},
+            )
             
             if not reuse_bot:
                 _register_node(sid20_other, botP_other, "F", str(sid), 1)
@@ -1978,13 +2026,19 @@ def generate_outputs(final_coords_map: Dict[str, List[Point3D]], all_models_data
             rid20 = f"{node_id_base(rid)}20"
             
             reuse_top_r = _closest_id(topP_r, known_nodes, eps=EPS)
-            reuse_bot_r = _closest_id(botP_r, known_nodes, eps=EPS)
             
             if not reuse_top_r:
                 _register_node(rid10, topP_r, "R", str(rid), 0)
                 node1_id_r = rid10
             else:
                 node1_id_r = reuse_top_r
+
+            reuse_bot_r = _closest_id(
+                botP_r,
+                known_nodes,
+                eps=EPS,
+                excluded_ids={node1_id_r},
+            )
             
             if not reuse_bot_r:
                 _register_node(rid20, botP_r, "R", str(rid), 1)
@@ -2061,8 +2115,14 @@ def generate_outputs(final_coords_map: Dict[str, List[Point3D]], all_models_data
             view_tag: str,
             member_id: str,
             endpoint_index: int,
+            excluded_ids: Optional[Set[str]] = None,
         ) -> str:
-            reuse_id = _closest_id(pt, known_nodes, eps=EPS)
+            reuse_id = _closest_id(
+                pt,
+                known_nodes,
+                eps=EPS,
+                excluded_ids=excluded_ids,
+            )
             if reuse_id:
                 return reuse_id
             node_id = preferred_id
@@ -2085,7 +2145,14 @@ def generate_outputs(final_coords_map: Dict[str, List[Point3D]], all_models_data
             )
             (p1, idx1), (p2, idx2) = ordered
             node1 = _register_x_node(f"{_x_node_prefix(view_tag, xid)}10", p1, view_tag, xid, idx1)
-            node2 = _register_x_node(f"{_x_node_prefix(view_tag, xid)}20", p2, view_tag, xid, idx2)
+            node2 = _register_x_node(
+                f"{_x_node_prefix(view_tag, xid)}20",
+                p2,
+                view_tag,
+                xid,
+                idx2,
+                excluded_ids={node1},
+            )
             _remember_member(view_tag, str(xid), node1, node2, p1, p2)
             member_id = str(xid)
 
@@ -2098,10 +2165,10 @@ def generate_outputs(final_coords_map: Dict[str, List[Point3D]], all_models_data
                 "symmetry_type": sym_type,
             })
 
-        tier_order = {"tier1": 0, "tier2": 1, "tier3": 2}
-
         def _x_sort_key(view_tag: str, xid: str):
-            return (tier_order.get(_tier_for(view_tag, str(xid)), 9), str(xid))
+            tiers = reference_tiers.get(view_tag) or {}
+            depth = (tiers.get("reference_depth") or {}).get(str(xid), 10**9)
+            return (depth, str(xid))
 
         for xid in sorted(front_x.keys(), key=lambda value: _x_sort_key("F", str(value))):
             fseg = final_coords_map.get(f"F_{xid}")
