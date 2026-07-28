@@ -260,13 +260,8 @@ def _point_to_segment_distance(p: Coord, a: Coord, b: Coord) -> float:
     return math.hypot(x0 - px, y0 - py)
 
 
-def _is_segment_interior_projection(
-    p: Coord,
-    a: Coord,
-    b: Coord,
-    endpoint_margin: float,
-) -> bool:
-    """Return whether the projection of ``p`` is clearly inside segment ``ab``."""
+def _segment_projection_ratio(p: Coord, a: Coord, b: Coord) -> Optional[float]:
+    """Return the unbounded projection ratio of ``p`` on segment ``ab``."""
     x0, y0 = p
     x1, y1 = a
     x2, y2 = b
@@ -274,11 +269,24 @@ def _is_segment_interior_projection(
     dy = y2 - y1
     length_sq = dx * dx + dy * dy
     if length_sq <= 1e-12:
+        return None
+    return ((x0 - x1) * dx + (y0 - y1) * dy) / length_sq
+
+
+def _is_segment_interior_projection(
+    p: Coord,
+    a: Coord,
+    b: Coord,
+    endpoint_margin: float,
+) -> bool:
+    """Return whether the projection of ``p`` is clearly inside segment ``ab``."""
+    ratio = _segment_projection_ratio(p, a, b)
+    if ratio is None:
         return False
 
-    t = ((x0 - x1) * dx + (y0 - y1) * dy) / length_sq
-    margin_ratio = min(0.5, endpoint_margin / math.sqrt(length_sq))
-    return margin_ratio < t < 1.0 - margin_ratio
+    length = math.hypot(b[0] - a[0], b[1] - a[1])
+    margin_ratio = min(0.5, endpoint_margin / length)
+    return margin_ratio < ratio < 1.0 - margin_ratio
 
 
 def _classify_reference_tiers(
@@ -335,7 +343,7 @@ def _classify_reference_tiers(
 
     tier2: CoordDict = {}
     tier3: CoordDict = {}
-    endpoint_hosts: Dict[str, List[Optional[Dict[str, str]]]] = {}
+    endpoint_hosts: Dict[str, List[Optional[Dict[str, object]]]] = {}
 
     resolved: CoordDict = dict(tier1)
     while remaining:
@@ -416,20 +424,31 @@ def _classify_reference_tiers(
         depth = 1 + max(host_depths, default=0)
         reference_depth[member_id] = depth
         (tier2 if depth == 1 else tier3)[member_id] = secondary[member_id]
-        hosts: List[Optional[Dict[str, str]]] = []
-        for host_id in host_ids:
+        hosts: List[Optional[Dict[str, object]]] = []
+        for endpoint_index, host_id in enumerate(host_ids):
             if not host_id:
                 hosts.append(None)
                 continue
             host_depth = reference_depth[host_id]
-            hosts.append({
+            host_data: Dict[str, object] = {
                 "kind": (
                     "tier1" if host_depth == 0
                     else "tier2" if host_depth == 1
                     else "tier3"
                 ),
                 "host": host_id,
-            })
+            }
+            host_segment = all_reachable.get(host_id)
+            member_segment = secondary.get(member_id)
+            if host_segment and member_segment and endpoint_index < len(member_segment):
+                source_ratio = _segment_projection_ratio(
+                    member_segment[endpoint_index],
+                    host_segment[0],
+                    host_segment[1],
+                )
+                if source_ratio is not None:
+                    host_data["ratio"] = max(0.0, min(1.0, source_ratio))
+            hosts.append(host_data)
         endpoint_hosts[member_id] = hosts
 
     return {

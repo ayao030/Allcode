@@ -1842,6 +1842,7 @@ def _reference_node_values(
     ref_ids: Tuple[str, str],
     ref_seg: List[Point3D],
     ratio_tolerance: float = 1e-3,
+    reference_ratio: Optional[float] = None,
 ) -> Dict[str, object]:
     """
     Build a node_type=12 coordinate payload.
@@ -1861,12 +1862,24 @@ def _reference_node_values(
     span = ref_seg[1][real_axis] - ref_seg[0][real_axis]
     if abs(span) <= 1e-8:
         raise ValueError(f"reference member {ref_ids} has no usable coordinate span")
-    ratio = (pt[real_axis] - ref_seg[0][real_axis]) / span
-    if ratio < -ratio_tolerance or ratio > 1.0 + ratio_tolerance:
-        raise ValueError(
-            f"reference node lies outside host member {ref_ids}: t={ratio:.6f}"
+    measured_ratio = (pt[real_axis] - ref_seg[0][real_axis]) / span
+    if reference_ratio is None:
+        if (
+            measured_ratio < -ratio_tolerance
+            or measured_ratio > 1.0 + ratio_tolerance
+        ):
+            raise ValueError(
+                f"reference node lies outside host member {ref_ids}: "
+                f"t={measured_ratio:.6f}"
+            )
+        ratio = max(0.0, min(1.0, measured_ratio))
+    else:
+        source_ratio = max(0.0, min(1.0, float(reference_ratio)))
+        reversed_ratio = 1.0 - source_ratio
+        ratio = min(
+            (source_ratio, reversed_ratio),
+            key=lambda candidate: abs(candidate - measured_ratio),
         )
-    ratio = max(0.0, min(1.0, ratio))
     real_value = ref_seg[0][real_axis] + ratio * span
 
     ref_iter = iter((_reference_value(ref_ids[0]), _reference_value(ref_ids[1])))
@@ -1926,7 +1939,7 @@ def generate_outputs(final_coords_map: Dict[str, List[Point3D]], all_models_data
         def _reference_node_data(
             pt: Point3D,
             view_tag: str,
-            host: Dict[str, str],
+            host: Dict[str, object],
         ) -> Tuple[Dict[str, object], Point3D]:
             host_key = (view_tag, str(host.get("host", "")))
             ref_ids = member_nodes.get(host_key)
@@ -1936,7 +1949,15 @@ def generate_outputs(final_coords_map: Dict[str, List[Point3D]], all_models_data
                     f"reference host {host_key[1]!r} is not available"
                 )
 
-            values = _reference_node_values(pt, ref_ids, list(ref_seg))
+            source_ratio = host.get("ratio")
+            values = _reference_node_values(
+                pt,
+                ref_ids,
+                list(ref_seg),
+                reference_ratio=(
+                    float(source_ratio) if source_ratio is not None else None
+                ),
+            )
             axis_names = ("X", "Y", "Z")
             real_axis = next(
                 idx for idx, axis_name in enumerate(axis_names)

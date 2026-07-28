@@ -1,3955 +1,1559 @@
 {
   "ganjian": [
     {
-      "member_id": "105",
-      "node1_id": "50211",
-      "node2_id": "119310",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "106",
-      "node1_id": "119110",
-      "node2_id": "119310",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "108",
-      "node1_id": "119110",
-      "node2_id": "119320",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "109",
-      "node1_id": "119120",
-      "node2_id": "119320",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "114",
-      "node1_id": "50211",
-      "node2_id": "129110",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "113",
-      "node1_id": "129112",
-      "node2_id": "50213",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "116",
-      "node1_id": "129112",
-      "node2_id": "129120",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "115",
-      "node1_id": "129122",
-      "node2_id": "129110",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "118",
-      "node1_id": "129122",
-      "node2_id": "10122",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "117",
-      "node1_id": "10120",
-      "node2_id": "129120",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "121",
-      "node1_id": "51411",
-      "node2_id": "139112",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "122",
-      "node1_id": "139110",
-      "node2_id": "51413",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "123",
-      "node1_id": "139110",
-      "node2_id": "139122",
-      "symmetry_type": 1
-    },
-    {
       "member_id": "124",
-      "node1_id": "139120",
-      "node2_id": "139112",
-      "symmetry_type": 1
+      "node1_id": "11511",
+      "node2_id": "319310",
+      "symmetry_type": 2
     },
     {
       "member_id": "125",
-      "node1_id": "139120",
-      "node2_id": "10122",
-      "symmetry_type": 1
+      "node1_id": "319110",
+      "node2_id": "319310",
+      "symmetry_type": 2
     },
     {
       "member_id": "126",
-      "node1_id": "10120",
-      "node2_id": "139122",
+      "node1_id": "319110",
+      "node2_id": "319320",
+      "symmetry_type": 2
+    },
+    {
+      "member_id": "127",
+      "node1_id": "319120",
+      "node2_id": "319320",
+      "symmetry_type": 2
+    },
+    {
+      "member_id": "136",
+      "node1_id": "11513",
+      "node2_id": "11511",
+      "symmetry_type": 0
+    },
+    {
+      "member_id": "142",
+      "node1_id": "329110",
+      "node2_id": "329112",
+      "symmetry_type": 0
+    },
+    {
+      "member_id": "143",
+      "node1_id": "329120",
+      "node2_id": "329122",
+      "symmetry_type": 0
+    },
+    {
+      "member_id": "140",
+      "node1_id": "339110",
+      "node2_id": "339112",
+      "symmetry_type": 0
+    },
+    {
+      "member_id": "141",
+      "node1_id": "339120",
+      "node2_id": "339122",
+      "symmetry_type": 0
+    },
+    {
+      "member_id": "107",
+      "node1_id": "11511",
+      "node2_id": "30120",
+      "symmetry_type": 2
+    },
+    {
+      "member_id": "105",
+      "node1_id": "12011",
+      "node2_id": "30120",
+      "symmetry_type": 2
+    },
+    {
+      "member_id": "2171",
+      "node1_id": "20811",
+      "node2_id": "419310",
+      "symmetry_type": 4
+    },
+    {
+      "member_id": "218",
+      "node1_id": "419110",
+      "node2_id": "419310",
+      "symmetry_type": 4
+    },
+    {
+      "member_id": "2082",
+      "node1_id": "20813",
+      "node2_id": "20811",
       "symmetry_type": 1
     },
     {
+      "member_id": "2391",
+      "node1_id": "20813",
+      "node2_id": "429112",
+      "symmetry_type": 1
+    },
+    {
+      "member_id": "2372",
+      "node1_id": "429110",
+      "node2_id": "40120",
+      "symmetry_type": 1
+    },
+    {
+      "member_id": "2392",
+      "node1_id": "429110",
+      "node2_id": "20811",
+      "symmetry_type": 1
+    },
+    {
+      "member_id": "234",
+      "node1_id": "40122",
+      "node2_id": "40120",
+      "symmetry_type": 1
+    },
+    {
+      "member_id": "2371",
+      "node1_id": "40122",
+      "node2_id": "429112",
+      "symmetry_type": 1
+    },
+    {
+      "member_id": "244",
+      "node1_id": "22011",
+      "node2_id": "439112",
+      "symmetry_type": 1
+    },
+    {
+      "member_id": "243",
+      "node1_id": "439110",
+      "node2_id": "22013",
+      "symmetry_type": 1
+    },
+    {
+      "member_id": "246",
+      "node1_id": "439110",
+      "node2_id": "40122",
+      "symmetry_type": 1
+    },
+    {
+      "member_id": "245",
+      "node1_id": "40120",
+      "node2_id": "439112",
+      "symmetry_type": 1
+    },
+    {
+      "member_id": "207",
+      "node1_id": "20811",
+      "node2_id": "40120",
+      "symmetry_type": 4
+    },
+    {
+      "member_id": "205",
+      "node1_id": "22011",
+      "node2_id": "40120",
+      "symmetry_type": 4
+    },
+    {
       "member_id": "101",
-      "node1_id": "50211",
+      "node1_id": "10110",
       "node2_id": "10120",
       "symmetry_type": 4
     },
     {
       "member_id": "103",
-      "node1_id": "51411",
-      "node2_id": "10120",
+      "node1_id": "10111",
+      "node2_id": "10121",
       "symmetry_type": 4
     },
     {
-      "member_id": "205",
-      "node1_id": "50711",
-      "node2_id": "219310",
+      "member_id": "101",
+      "node1_id": "10113",
+      "node2_id": "10123",
       "symmetry_type": 4
     },
     {
-      "member_id": "206",
-      "node1_id": "219110",
-      "node2_id": "219310",
+      "member_id": "102",
+      "node1_id": "10111",
+      "node2_id": "10121",
       "symmetry_type": 4
     },
     {
-      "member_id": "208",
-      "node1_id": "219110",
-      "node2_id": "219320",
-      "symmetry_type": 4
+      "member_id": "115",
+      "node1_id": "11510",
+      "node2_id": "11511",
+      "symmetry_type": 2
     },
     {
-      "member_id": "209",
-      "node1_id": "219120",
-      "node2_id": "219320",
-      "symmetry_type": 4
+      "member_id": "120",
+      "node1_id": "12010",
+      "node2_id": "12011",
+      "symmetry_type": 2
     },
     {
-      "member_id": "214",
-      "node1_id": "50713",
-      "node2_id": "229112",
+      "member_id": "131",
+      "node1_id": "10110",
+      "node2_id": "10111",
+      "symmetry_type": 2
+    },
+    {
+      "member_id": "131",
+      "node1_id": "10111",
+      "node2_id": "10113",
       "symmetry_type": 1
     },
     {
-      "member_id": "213",
-      "node1_id": "229110",
-      "node2_id": "50711",
+      "member_id": "136",
+      "node1_id": "11511",
+      "node2_id": "11513",
       "symmetry_type": 1
     },
     {
-      "member_id": "216",
-      "node1_id": "229110",
-      "node2_id": "229122",
+      "member_id": "139",
+      "node1_id": "12011",
+      "node2_id": "12013",
       "symmetry_type": 1
     },
     {
-      "member_id": "215",
-      "node1_id": "229120",
-      "node2_id": "229112",
+      "member_id": "111",
+      "node1_id": "F11110",
+      "node2_id": "10121",
+      "symmetry_type": 2
+    },
+    {
+      "member_id": "112",
+      "node1_id": "10120",
+      "node2_id": "F11111",
+      "symmetry_type": 2
+    },
+    {
+      "member_id": "113",
+      "node1_id": "F11110",
+      "node2_id": "11511",
+      "symmetry_type": 2
+    },
+    {
+      "member_id": "114",
+      "node1_id": "11510",
+      "node2_id": "F11111",
+      "symmetry_type": 2
+    },
+    {
+      "member_id": "119_1",
+      "node1_id": "11510",
+      "node2_id": "12011",
+      "symmetry_type": 2
+    },
+    {
+      "member_id": "119_2",
+      "node1_id": "12010",
+      "node2_id": "11511",
+      "symmetry_type": 2
+    },
+    {
+      "member_id": "130",
+      "node1_id": "12010",
+      "node2_id": "10111",
+      "symmetry_type": 2
+    },
+    {
+      "member_id": "109",
+      "node1_id": "F10910",
+      "node2_id": "F10920",
+      "symmetry_type": 2
+    },
+    {
+      "member_id": "113",
+      "node1_id": "11513",
+      "node2_id": "F11111",
       "symmetry_type": 1
     },
     {
-      "member_id": "218",
-      "node1_id": "229120",
-      "node2_id": "20120",
+      "member_id": "114",
+      "node1_id": "11511",
+      "node2_id": "F11113",
       "symmetry_type": 1
     },
     {
-      "member_id": "217",
-      "node1_id": "20122",
-      "node2_id": "229122",
+      "member_id": "130",
+      "node1_id": "10113",
+      "node2_id": "12011",
       "symmetry_type": 1
     },
     {
-      "member_id": "224",
-      "node1_id": "50911",
-      "node2_id": "239112",
+      "member_id": "134",
+      "node1_id": "F11111",
+      "node2_id": "10123",
       "symmetry_type": 1
     },
     {
-      "member_id": "223",
-      "node1_id": "239110",
-      "node2_id": "50913",
+      "member_id": "135",
+      "node1_id": "F11113",
+      "node2_id": "10121",
       "symmetry_type": 1
     },
     {
-      "member_id": "226",
-      "node1_id": "239110",
-      "node2_id": "239122",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "225",
-      "node1_id": "239120",
-      "node2_id": "239112",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "228",
-      "node1_id": "239120",
-      "node2_id": "20122",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "227",
-      "node1_id": "20120",
-      "node2_id": "239122",
+      "member_id": "138",
+      "node1_id": "12011",
+      "node2_id": "11513",
       "symmetry_type": 1
     },
     {
       "member_id": "201",
-      "node1_id": "50711",
+      "node1_id": "10120",
       "node2_id": "20120",
       "symmetry_type": 4
     },
     {
-      "member_id": "203",
-      "node1_id": "50911",
-      "node2_id": "20120",
+      "member_id": "202",
+      "node1_id": "10121",
+      "node2_id": "20121",
       "symmetry_type": 4
     },
     {
-      "member_id": "305",
-      "node1_id": "61211",
-      "node2_id": "319310",
+      "member_id": "201",
+      "node1_id": "10123",
+      "node2_id": "20123",
       "symmetry_type": 4
     },
     {
-      "member_id": "306",
-      "node1_id": "319110",
-      "node2_id": "319310",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "308",
-      "node1_id": "319110",
-      "node2_id": "319320",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "309",
-      "node1_id": "319120",
-      "node2_id": "319320",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "314",
-      "node1_id": "61213",
-      "node2_id": "329112",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "313",
-      "node1_id": "329110",
-      "node2_id": "61211",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "316",
-      "node1_id": "329110",
-      "node2_id": "329122",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "315",
-      "node1_id": "329120",
-      "node2_id": "329112",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "318",
-      "node1_id": "329120",
-      "node2_id": "30120",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "317",
-      "node1_id": "30122",
-      "node2_id": "329122",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "324",
-      "node1_id": "50221",
-      "node2_id": "339112",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "323",
-      "node1_id": "339110",
-      "node2_id": "50223",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "326",
-      "node1_id": "339110",
-      "node2_id": "339122",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "325",
-      "node1_id": "339120",
-      "node2_id": "339112",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "328",
-      "node1_id": "339120",
-      "node2_id": "30122",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "327",
-      "node1_id": "30120",
-      "node2_id": "339122",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "301",
-      "node1_id": "61211",
-      "node2_id": "30120",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "303",
-      "node1_id": "50221",
-      "node2_id": "30120",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "405",
-      "node1_id": "60511",
-      "node2_id": "419310",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "406",
-      "node1_id": "419110",
-      "node2_id": "419310",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "408",
-      "node1_id": "419110",
-      "node2_id": "419320",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "409",
-      "node1_id": "419120",
-      "node2_id": "419320",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "414",
-      "node1_id": "60513",
-      "node2_id": "429112",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "413",
-      "node1_id": "429110",
-      "node2_id": "60511",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "416",
-      "node1_id": "429110",
-      "node2_id": "429122",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "415",
-      "node1_id": "429120",
-      "node2_id": "429112",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "418",
-      "node1_id": "429120",
-      "node2_id": "40120",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "417",
-      "node1_id": "40122",
-      "node2_id": "429122",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "425",
-      "node1_id": "60711",
-      "node2_id": "439112",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "424",
-      "node1_id": "439110",
-      "node2_id": "60713",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "427",
-      "node1_id": "439110",
-      "node2_id": "439122",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "426",
-      "node1_id": "439120",
-      "node2_id": "439112",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "429",
-      "node1_id": "439120",
-      "node2_id": "40122",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "428",
-      "node1_id": "40120",
-      "node2_id": "439122",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "401",
-      "node1_id": "60511",
-      "node2_id": "40120",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "403",
-      "node1_id": "60711",
-      "node2_id": "40120",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "502",
-      "node1_id": "50210",
-      "node2_id": "50220",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "501",
-      "node1_id": "50211",
-      "node2_id": "50221",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "502",
-      "node1_id": "50213",
-      "node2_id": "50223",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "507",
-      "node1_id": "50710",
-      "node2_id": "50711",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "509",
-      "node1_id": "50910",
-      "node2_id": "50911",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "514",
-      "node1_id": "51410",
-      "node2_id": "51411",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "516",
-      "node1_id": "50210",
-      "node2_id": "50211",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "537",
-      "node1_id": "50711",
-      "node2_id": "50713",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "539",
-      "node1_id": "50911",
-      "node2_id": "50913",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "544",
-      "node1_id": "51411",
-      "node2_id": "51413",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "546",
-      "node1_id": "50211",
-      "node2_id": "50213",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "503",
-      "node1_id": "F50310",
-      "node2_id": "50221",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "504",
-      "node1_id": "50220",
-      "node2_id": "F50311",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "505",
-      "node1_id": "50710",
-      "node2_id": "F50311",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "506",
-      "node1_id": "F50310",
-      "node2_id": "50711",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "508_1",
-      "node1_id": "50910",
-      "node2_id": "50711",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "508_2",
-      "node1_id": "50710",
-      "node2_id": "50911",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "510",
-      "node1_id": "F51010",
-      "node2_id": "50911",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "511",
-      "node1_id": "50910",
-      "node2_id": "F51011",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "512",
-      "node1_id": "51410",
-      "node2_id": "F51011",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "513",
-      "node1_id": "F51010",
-      "node2_id": "51411",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "515_1",
-      "node1_id": "51410",
-      "node2_id": "50211",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "515_2",
-      "node1_id": "50210",
-      "node2_id": "51411",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "517",
-      "node1_id": "F51710",
-      "node2_id": "F51720",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "518",
-      "node1_id": "F51721",
-      "node2_id": "F51711",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "519_1",
-      "node1_id": "F519110",
-      "node2_id": "F51710",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "519_2",
-      "node1_id": "F51711",
-      "node2_id": "F519111",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "520",
-      "node1_id": "F519110",
-      "node2_id": "F51720",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "521",
-      "node1_id": "F51721",
-      "node2_id": "F519111",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "522",
-      "node1_id": "F52210",
-      "node2_id": "F52220",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "523",
-      "node1_id": "F52221",
-      "node2_id": "F52211",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "524_1",
-      "node1_id": "F524110",
-      "node2_id": "F52210",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "524_2",
-      "node1_id": "F52211",
-      "node2_id": "F524111",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "525",
-      "node1_id": "F524110",
-      "node2_id": "F52220",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "526",
-      "node1_id": "F52221",
-      "node2_id": "F524111",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "533",
-      "node1_id": "F50311",
-      "node2_id": "50223",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "534",
-      "node1_id": "F50313",
-      "node2_id": "50221",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "535",
-      "node1_id": "50711",
-      "node2_id": "F50313",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "536",
-      "node1_id": "50713",
-      "node2_id": "F50311",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "538_1",
-      "node1_id": "50913",
-      "node2_id": "50711",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "538_2",
-      "node1_id": "50911",
-      "node2_id": "50713",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "540",
-      "node1_id": "F51011",
-      "node2_id": "50913",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "541",
-      "node1_id": "F51013",
-      "node2_id": "50911",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "542",
-      "node1_id": "51411",
-      "node2_id": "F51013",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "543",
-      "node1_id": "51413",
-      "node2_id": "F51011",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "545_1",
-      "node1_id": "50211",
-      "node2_id": "51413",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "545_2",
-      "node1_id": "50213",
-      "node2_id": "51411",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "517",
-      "node1_id": "F51722",
-      "node2_id": "R51720",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "518",
-      "node1_id": "F51720",
-      "node2_id": "R51722",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "519_1",
-      "node1_id": "R519110",
-      "node2_id": "R51720",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "519_2",
-      "node1_id": "R519112",
-      "node2_id": "R51722",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "520",
-      "node1_id": "R519110",
-      "node2_id": "F51722",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "521",
-      "node1_id": "R519112",
-      "node2_id": "F51720",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "522",
-      "node1_id": "F52222",
-      "node2_id": "R52220",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "523",
-      "node1_id": "F52220",
-      "node2_id": "R52222",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "524_1",
-      "node1_id": "R524110",
-      "node2_id": "R52220",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "524_2",
-      "node1_id": "R524112",
-      "node2_id": "R52222",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "525",
-      "node1_id": "R524110",
-      "node2_id": "F52222",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "526",
-      "node1_id": "R524112",
-      "node2_id": "F52220",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "602",
-      "node1_id": "50220",
-      "node2_id": "60220",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "601",
-      "node1_id": "50221",
-      "node2_id": "60221",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "602",
-      "node1_id": "50223",
-      "node2_id": "60223",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "605",
-      "node1_id": "60510",
-      "node2_id": "60511",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "607",
-      "node1_id": "60710",
-      "node2_id": "60711",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "612",
-      "node1_id": "61210",
-      "node2_id": "61211",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "614",
-      "node1_id": "50220",
-      "node2_id": "50221",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "644",
-      "node1_id": "60511",
-      "node2_id": "60513",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "646",
-      "node1_id": "60711",
-      "node2_id": "60713",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "647",
-      "node1_id": "61211",
-      "node2_id": "61213",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "649",
-      "node1_id": "50221",
-      "node2_id": "50223",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "604_1",
-      "node1_id": "60220",
-      "node2_id": "60511",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "604_2",
-      "node1_id": "60510",
-      "node2_id": "60221",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "606_1",
-      "node1_id": "60710",
-      "node2_id": "F606120",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "606_2",
-      "node1_id": "F606120",
-      "node2_id": "60711",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "608",
-      "node1_id": "F60810",
-      "node2_id": "60711",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "609",
-      "node1_id": "60710",
-      "node2_id": "F60811",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "610",
-      "node1_id": "61210",
-      "node2_id": "F60811",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "611",
-      "node1_id": "F60810",
-      "node2_id": "61211",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "613_1",
-      "node1_id": "50220",
-      "node2_id": "F613120",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "613_2",
-      "node1_id": "F613120",
-      "node2_id": "50221",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "615",
-      "node1_id": "F61510",
-      "node2_id": "F61520",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "616",
-      "node1_id": "F61521",
-      "node2_id": "F61511",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "617_1",
-      "node1_id": "F617110",
-      "node2_id": "F61510",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "617_2",
-      "node1_id": "F61511",
-      "node2_id": "F617111",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "618",
-      "node1_id": "F617110",
-      "node2_id": "F61520",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "619",
-      "node1_id": "F61521",
-      "node2_id": "F617111",
+      "member_id": "208",
+      "node1_id": "20810",
+      "node2_id": "20811",
       "symmetry_type": 2
     },
     {
-      "member_id": "620_1",
-      "node1_id": "60510",
-      "node2_id": "F620120",
+      "member_id": "220",
+      "node1_id": "22010",
+      "node2_id": "22011",
       "symmetry_type": 2
     },
     {
-      "member_id": "620_2",
-      "node1_id": "F620210",
-      "node2_id": "60511",
+      "member_id": "224",
+      "node1_id": "10120",
+      "node2_id": "10121",
       "symmetry_type": 2
     },
     {
-      "member_id": "621",
-      "node1_id": "F62110",
-      "node2_id": "F62120",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "622",
-      "node1_id": "F62121",
-      "node2_id": "F62111",
-      "symmetry_type": 2
-    },
-    {
-      "member_id": "623_1",
-      "node1_id": "F623110",
-      "node2_id": "F62110",
-      "symmetry_type": 2
+      "member_id": "208",
+      "node1_id": "20811",
+      "node2_id": "20813",
+      "symmetry_type": 1
     },
     {
-      "member_id": "623_2",
-      "node1_id": "F62111",
-      "node2_id": "F623111",
-      "symmetry_type": 2
+      "member_id": "230",
+      "node1_id": "22011",
+      "node2_id": "22013",
+      "symmetry_type": 1
     },
     {
-      "member_id": "624",
-      "node1_id": "F623110",
-      "node2_id": "F62120",
-      "symmetry_type": 2
+      "member_id": "232",
+      "node1_id": "10121",
+      "node2_id": "10123",
+      "symmetry_type": 1
     },
     {
-      "member_id": "625",
-      "node1_id": "F62121",
-      "node2_id": "F623111",
+      "member_id": "212_1",
+      "node1_id": "22010",
+      "node2_id": "20121",
       "symmetry_type": 2
     },
     {
-      "member_id": "626",
-      "node1_id": "F62610",
-      "node2_id": "F62620",
+      "member_id": "212_2",
+      "node1_id": "20810",
+      "node2_id": "F212220",
       "symmetry_type": 2
     },
     {
-      "member_id": "627",
-      "node1_id": "F62621",
-      "node2_id": "F62611",
+      "member_id": "221_1",
+      "node1_id": "22010",
+      "node2_id": "F221120",
       "symmetry_type": 2
     },
     {
-      "member_id": "628_1",
-      "node1_id": "F62611",
-      "node2_id": "F628120",
+      "member_id": "221_2",
+      "node1_id": "F221121",
+      "node2_id": "F212220",
       "symmetry_type": 2
     },
     {
-      "member_id": "628_2",
-      "node1_id": "F628121",
-      "node2_id": "F62610",
+      "member_id": "223_1",
+      "node1_id": "F221121",
+      "node2_id": "10121",
       "symmetry_type": 2
     },
     {
-      "member_id": "629",
-      "node1_id": "F628121",
-      "node2_id": "F62620",
+      "member_id": "223_2",
+      "node1_id": "10120",
+      "node2_id": "F221120",
       "symmetry_type": 2
     },
     {
-      "member_id": "630",
-      "node1_id": "F62621",
-      "node2_id": "F628120",
+      "member_id": "211",
+      "node1_id": "F21110",
+      "node2_id": "F21120",
       "symmetry_type": 2
     },
     {
-      "member_id": "631_1",
-      "node1_id": "61210",
-      "node2_id": "F631120",
+      "member_id": "213",
+      "node1_id": "F21310",
+      "node2_id": "F21120",
       "symmetry_type": 2
     },
     {
-      "member_id": "631_2",
-      "node1_id": "F631210",
-      "node2_id": "61211",
+      "member_id": "214",
+      "node1_id": "F21120",
+      "node2_id": "F21420",
       "symmetry_type": 2
-    },
-    {
-      "member_id": "608",
-      "node1_id": "F60811",
-      "node2_id": "60713",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "609",
-      "node1_id": "F60813",
-      "node2_id": "60711",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "610",
-      "node1_id": "61211",
-      "node2_id": "F60813",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "611",
-      "node1_id": "61213",
-      "node2_id": "F60811",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "643_1",
-      "node1_id": "60513",
-      "node2_id": "60221",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "643_2",
-      "node1_id": "60511",
-      "node2_id": "60223",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "645_1",
-      "node1_id": "60711",
-      "node2_id": "R645120",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "645_2",
-      "node1_id": "60713",
-      "node2_id": "R645120",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "648_1",
-      "node1_id": "50221",
-      "node2_id": "R648120",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "648_2",
-      "node1_id": "50223",
-      "node2_id": "R648120",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "615",
-      "node1_id": "F61522",
-      "node2_id": "R61520",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "616",
-      "node1_id": "F61520",
-      "node2_id": "R61522",
-      "symmetry_type": 1
     },
     {
-      "member_id": "617_1",
-      "node1_id": "R617110",
-      "node2_id": "R61522",
+      "member_id": "221_1",
+      "node1_id": "F221122",
+      "node2_id": "22011",
       "symmetry_type": 1
     },
     {
-      "member_id": "617_2",
-      "node1_id": "R617112",
-      "node2_id": "R61520",
+      "member_id": "221_2",
+      "node1_id": "F221120",
+      "node2_id": "22013",
       "symmetry_type": 1
     },
     {
-      "member_id": "618",
-      "node1_id": "R617112",
-      "node2_id": "F61522",
+      "member_id": "223_1",
+      "node1_id": "10123",
+      "node2_id": "F221120",
       "symmetry_type": 1
     },
     {
-      "member_id": "619",
-      "node1_id": "R617110",
-      "node2_id": "F61520",
+      "member_id": "223_2",
+      "node1_id": "10121",
+      "node2_id": "F221122",
       "symmetry_type": 1
     },
     {
-      "member_id": "621",
-      "node1_id": "F62122",
-      "node2_id": "R62120",
+      "member_id": "229_1",
+      "node1_id": "22013",
+      "node2_id": "20811",
       "symmetry_type": 1
     },
     {
-      "member_id": "622",
-      "node1_id": "F62120",
-      "node2_id": "R62122",
+      "member_id": "229_2",
+      "node1_id": "22011",
+      "node2_id": "20813",
       "symmetry_type": 1
     },
     {
-      "member_id": "623_1",
-      "node1_id": "R623110",
-      "node2_id": "R62120",
+      "member_id": "211",
+      "node1_id": "R21110",
+      "node2_id": "R21120",
       "symmetry_type": 1
-    },
-    {
-      "member_id": "623_2",
-      "node1_id": "R623112",
-      "node2_id": "R62122",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "624",
-      "node1_id": "R623110",
-      "node2_id": "F62122",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "625",
-      "node1_id": "R623112",
-      "node2_id": "F62120",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "626",
-      "node1_id": "F62622",
-      "node2_id": "R62620",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "627",
-      "node1_id": "F62620",
-      "node2_id": "R62622",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "628_1",
-      "node1_id": "R628110",
-      "node2_id": "R62620",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "628_2",
-      "node1_id": "R628112",
-      "node2_id": "R62622",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "629",
-      "node1_id": "R628110",
-      "node2_id": "F62622",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "630",
-      "node1_id": "R628112",
-      "node2_id": "F62620",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "650_1",
-      "node1_id": "R650110",
-      "node2_id": "60513",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "650_2",
-      "node1_id": "R650210",
-      "node2_id": "60511",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "651_1",
-      "node1_id": "R651110",
-      "node2_id": "61211",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "651_2",
-      "node1_id": "R651210",
-      "node2_id": "61213",
-      "symmetry_type": 1
-    },
-    {
-      "member_id": "701",
-      "node1_id": "70110",
-      "node2_id": "70120",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "702",
-      "node1_id": "70210",
-      "node2_id": "70220",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "704",
-      "node1_id": "70410",
-      "node2_id": "70420",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "704",
-      "node1_id": "70430",
-      "node2_id": "70440",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "705",
-      "node1_id": "70510",
-      "node2_id": "70520",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "705",
-      "node1_id": "70530",
-      "node2_id": "70540",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "706",
-      "node1_id": "70610",
-      "node2_id": "70620",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "706",
-      "node1_id": "70630",
-      "node2_id": "70640",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "707",
-      "node1_id": "70710",
-      "node2_id": "70720",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "707",
-      "node1_id": "70730",
-      "node2_id": "70740",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "708",
-      "node1_id": "70810",
-      "node2_id": "70811",
-      "symmetry_type": 2
     },
     {
-      "member_id": "708",
-      "node1_id": "70810",
-      "node2_id": "70812",
+      "member_id": "213",
+      "node1_id": "R21110",
+      "node2_id": "F21311",
       "symmetry_type": 1
-    },
-    {
-      "member_id": "709",
-      "node1_id": "70910",
-      "node2_id": "70920",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "709",
-      "node1_id": "70930",
-      "node2_id": "70940",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "710",
-      "node1_id": "71010",
-      "node2_id": "71020",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "710",
-      "node1_id": "71030",
-      "node2_id": "71040",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "711_1",
-      "node1_id": "711110",
-      "node2_id": "711120",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "711_1",
-      "node1_id": "711130",
-      "node2_id": "711140",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "711_2",
-      "node1_id": "711210",
-      "node2_id": "711220",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "711_2",
-      "node1_id": "711230",
-      "node2_id": "711240",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "712_1",
-      "node1_id": "712110",
-      "node2_id": "712120",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "712_1",
-      "node1_id": "712130",
-      "node2_id": "712140",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "712_2",
-      "node1_id": "712210",
-      "node2_id": "712220",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "712_2",
-      "node1_id": "712230",
-      "node2_id": "712240",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "713_1",
-      "node1_id": "713110",
-      "node2_id": "713120",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "713_1",
-      "node1_id": "713130",
-      "node2_id": "713140",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "713_2",
-      "node1_id": "713210",
-      "node2_id": "713220",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "713_2",
-      "node1_id": "713230",
-      "node2_id": "713240",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "1101",
-      "node1_id": "110110",
-      "node2_id": "110120",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "1102",
-      "node1_id": "110210",
-      "node2_id": "110220",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "1104",
-      "node1_id": "110410",
-      "node2_id": "110411",
-      "symmetry_type": 2
     },
     {
-      "member_id": "1104",
-      "node1_id": "110410",
-      "node2_id": "110412",
+      "member_id": "214",
+      "node1_id": "R21110",
+      "node2_id": "F21313",
       "symmetry_type": 1
-    },
-    {
-      "member_id": "1105",
-      "node1_id": "110510",
-      "node2_id": "110520",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "1105",
-      "node1_id": "110530",
-      "node2_id": "110540",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "1106",
-      "node1_id": "110610",
-      "node2_id": "110620",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "1106",
-      "node1_id": "110630",
-      "node2_id": "110640",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "1107",
-      "node1_id": "110710",
-      "node2_id": "110720",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "1107",
-      "node1_id": "110730",
-      "node2_id": "110740",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "1108",
-      "node1_id": "110810",
-      "node2_id": "110820",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "1108",
-      "node1_id": "110830",
-      "node2_id": "110840",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "1109",
-      "node1_id": "110910",
-      "node2_id": "110920",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "1109",
-      "node1_id": "110930",
-      "node2_id": "110940",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "1110",
-      "node1_id": "111010",
-      "node2_id": "111020",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "1110",
-      "node1_id": "111030",
-      "node2_id": "111040",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "1111_1",
-      "node1_id": "1111110",
-      "node2_id": "1111120",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "1111_1",
-      "node1_id": "1111130",
-      "node2_id": "1111140",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "1111_2",
-      "node1_id": "1111210",
-      "node2_id": "1111220",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "1111_2",
-      "node1_id": "1111230",
-      "node2_id": "1111240",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "1112",
-      "node1_id": "111210",
-      "node2_id": "111220",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "1112",
-      "node1_id": "111230",
-      "node2_id": "111240",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "1113",
-      "node1_id": "111310",
-      "node2_id": "111320",
-      "symmetry_type": 4
-    },
-    {
-      "member_id": "1113",
-      "node1_id": "111330",
-      "node2_id": "111340",
-      "symmetry_type": 4
     },
     {
-      "member_id": "1114_1",
-      "node1_id": "1114110",
-      "node2_id": "1114120",
+      "member_id": "1401",
+      "node1_id": "140110",
+      "node2_id": "140120",
       "symmetry_type": 4
     },
     {
-      "member_id": "1114_1",
-      "node1_id": "1114130",
-      "node2_id": "1114140",
+      "member_id": "1402",
+      "node1_id": "140210",
+      "node2_id": "140220",
       "symmetry_type": 4
     },
     {
-      "member_id": "1114_2",
-      "node1_id": "1114210",
-      "node2_id": "1114220",
+      "member_id": "1403_1",
+      "node1_id": "1403110",
+      "node2_id": "1403120",
       "symmetry_type": 4
     },
     {
-      "member_id": "1114_2",
-      "node1_id": "1114230",
-      "node2_id": "1114240",
+      "member_id": "1403_1",
+      "node1_id": "1403130",
+      "node2_id": "1403140",
       "symmetry_type": 4
     },
     {
-      "member_id": "1115",
-      "node1_id": "111510",
-      "node2_id": "111520",
+      "member_id": "1403_2",
+      "node1_id": "1403210",
+      "node2_id": "1403220",
       "symmetry_type": 4
     },
     {
-      "member_id": "1115",
-      "node1_id": "111530",
-      "node2_id": "111540",
+      "member_id": "1403_2",
+      "node1_id": "1403230",
+      "node2_id": "1403240",
       "symmetry_type": 4
     },
     {
-      "member_id": "1116",
-      "node1_id": "111610",
-      "node2_id": "111620",
+      "member_id": "1405_1",
+      "node1_id": "1405110",
+      "node2_id": "1405120",
       "symmetry_type": 4
     },
     {
-      "member_id": "1116",
-      "node1_id": "111630",
-      "node2_id": "111640",
+      "member_id": "1405_1",
+      "node1_id": "1405130",
+      "node2_id": "1405140",
       "symmetry_type": 4
     },
     {
-      "member_id": "1117_1",
-      "node1_id": "1117110",
-      "node2_id": "1117120",
+      "member_id": "1405_2",
+      "node1_id": "1405210",
+      "node2_id": "1405220",
       "symmetry_type": 4
     },
     {
-      "member_id": "1117_1",
-      "node1_id": "1117130",
-      "node2_id": "1117140",
+      "member_id": "1405_2",
+      "node1_id": "1405230",
+      "node2_id": "1405240",
       "symmetry_type": 4
     },
     {
-      "member_id": "1117_2",
-      "node1_id": "1117210",
-      "node2_id": "1117220",
+      "member_id": "1406_1",
+      "node1_id": "1406110",
+      "node2_id": "1406120",
       "symmetry_type": 4
     },
     {
-      "member_id": "1117_2",
-      "node1_id": "1117230",
-      "node2_id": "1117240",
+      "member_id": "1406_1",
+      "node1_id": "1406130",
+      "node2_id": "1406140",
       "symmetry_type": 4
     },
     {
-      "member_id": "1118",
-      "node1_id": "111810",
-      "node2_id": "111820",
+      "member_id": "1406_2",
+      "node1_id": "1406210",
+      "node2_id": "1406220",
       "symmetry_type": 4
     },
     {
-      "member_id": "1118",
-      "node1_id": "111830",
-      "node2_id": "111840",
+      "member_id": "1406_2",
+      "node1_id": "1406230",
+      "node2_id": "1406240",
       "symmetry_type": 4
     },
     {
-      "member_id": "1119",
-      "node1_id": "111910",
-      "node2_id": "111920",
+      "member_id": "1406_3",
+      "node1_id": "1406310",
+      "node2_id": "1406320",
       "symmetry_type": 4
     },
     {
-      "member_id": "1119",
-      "node1_id": "111930",
-      "node2_id": "111940",
+      "member_id": "1406_3",
+      "node1_id": "1406330",
+      "node2_id": "1406340",
       "symmetry_type": 4
     },
     {
-      "member_id": "1120_1",
-      "node1_id": "1120110",
-      "node2_id": "1120120",
+      "member_id": "1406_4",
+      "node1_id": "1406410",
+      "node2_id": "1406420",
       "symmetry_type": 4
     },
     {
-      "member_id": "1120_1",
-      "node1_id": "1120130",
-      "node2_id": "1120140",
+      "member_id": "1406_4",
+      "node1_id": "1406430",
+      "node2_id": "1406440",
       "symmetry_type": 4
     },
     {
-      "member_id": "1120_2",
-      "node1_id": "1120210",
-      "node2_id": "1120220",
+      "member_id": "1407",
+      "node1_id": "140710",
+      "node2_id": "140720",
       "symmetry_type": 4
     },
     {
-      "member_id": "1120_2",
-      "node1_id": "1120230",
-      "node2_id": "1120240",
+      "member_id": "1407",
+      "node1_id": "140730",
+      "node2_id": "140740",
       "symmetry_type": 4
     },
     {
-      "member_id": "1121",
-      "node1_id": "112110",
-      "node2_id": "112120",
+      "member_id": "1408",
+      "node1_id": "140810",
+      "node2_id": "140820",
       "symmetry_type": 4
     },
     {
-      "member_id": "1121",
-      "node1_id": "112130",
-      "node2_id": "112140",
+      "member_id": "1408",
+      "node1_id": "140830",
+      "node2_id": "140840",
       "symmetry_type": 4
     },
     {
-      "member_id": "1122",
-      "node1_id": "112210",
-      "node2_id": "112220",
+      "member_id": "1410_1",
+      "node1_id": "1410110",
+      "node2_id": "1410120",
       "symmetry_type": 4
     },
     {
-      "member_id": "1122",
-      "node1_id": "112230",
-      "node2_id": "112240",
+      "member_id": "1410_1",
+      "node1_id": "1410130",
+      "node2_id": "1410140",
       "symmetry_type": 4
     },
     {
-      "member_id": "1123",
-      "node1_id": "112310",
-      "node2_id": "112320",
+      "member_id": "1410_2",
+      "node1_id": "1410210",
+      "node2_id": "1410220",
       "symmetry_type": 4
     },
     {
-      "member_id": "1123",
-      "node1_id": "112330",
-      "node2_id": "112340",
+      "member_id": "1410_2",
+      "node1_id": "1410230",
+      "node2_id": "1410240",
       "symmetry_type": 4
     },
     {
-      "member_id": "1124",
-      "node1_id": "112410",
-      "node2_id": "112420",
+      "member_id": "1411_1",
+      "node1_id": "1411110",
+      "node2_id": "1411120",
       "symmetry_type": 4
     },
     {
-      "member_id": "1124",
-      "node1_id": "112430",
-      "node2_id": "112440",
+      "member_id": "1411_1",
+      "node1_id": "1411130",
+      "node2_id": "1411140",
       "symmetry_type": 4
     },
     {
-      "member_id": "1125_1",
-      "node1_id": "1125110",
-      "node2_id": "1125120",
+      "member_id": "1411_2",
+      "node1_id": "1411210",
+      "node2_id": "1411220",
       "symmetry_type": 4
     },
     {
-      "member_id": "1125_1",
-      "node1_id": "1125130",
-      "node2_id": "1125140",
+      "member_id": "1411_2",
+      "node1_id": "1411230",
+      "node2_id": "1411240",
       "symmetry_type": 4
     },
     {
-      "member_id": "1125_2",
-      "node1_id": "1125210",
-      "node2_id": "1125220",
+      "member_id": "1412",
+      "node1_id": "141210",
+      "node2_id": "141220",
       "symmetry_type": 4
     },
     {
-      "member_id": "1125_2",
-      "node1_id": "1125230",
-      "node2_id": "1125240",
+      "member_id": "1412",
+      "node1_id": "141230",
+      "node2_id": "141240",
       "symmetry_type": 4
     },
     {
-      "member_id": "1126",
-      "node1_id": "112610",
-      "node2_id": "112620",
+      "member_id": "1413",
+      "node1_id": "141310",
+      "node2_id": "141320",
       "symmetry_type": 4
     },
     {
-      "member_id": "1126",
-      "node1_id": "112630",
-      "node2_id": "112640",
+      "member_id": "1413",
+      "node1_id": "141330",
+      "node2_id": "141340",
       "symmetry_type": 4
     },
     {
-      "member_id": "1127",
-      "node1_id": "112710",
-      "node2_id": "112720",
-      "symmetry_type": 4
+      "member_id": "1415",
+      "node1_id": "141510",
+      "node2_id": "141511",
+      "symmetry_type": 2
     },
     {
-      "member_id": "1127",
-      "node1_id": "112730",
-      "node2_id": "112740",
-      "symmetry_type": 4
+      "member_id": "1415",
+      "node1_id": "141510",
+      "node2_id": "141512",
+      "symmetry_type": 1
     }
   ],
   "jiedian": [
     {
-      "node_id": "10120",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": 1139.753,
-      "Y": -48.59,
-      "Z": 0.0
-    },
-    {
-      "node_id": "119110",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": 460.616,
-      "Y": "150211",
-      "Z": "110120"
-    },
-    {
-      "node_id": "119120",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": 782.805,
-      "Y": "150211",
-      "Z": "110120"
-    },
-    {
-      "node_id": "119310",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": 478.511,
-      "Y": "151411",
-      "Z": "110120"
-    },
-    {
-      "node_id": "119320",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": 793.473,
-      "Y": "151411",
-      "Z": "110120"
-    },
-    {
-      "node_id": "129110",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": 485.315,
-      "Y": "150213",
-      "Z": "110122"
-    },
-    {
-      "node_id": "129120",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": 797.16,
-      "Y": "150213",
-      "Z": "110122"
-    },
-    {
-      "node_id": "139110",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": 498.877,
-      "Y": "151411",
-      "Z": "110120"
-    },
-    {
-      "node_id": "139120",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": 829.241,
-      "Y": "151411",
-      "Z": "110120"
-    },
-    {
-      "node_id": "20120",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": 1251.445,
-      "Y": -87.745,
-      "Z": 1511.5
-    },
-    {
-      "node_id": "219110",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": 542.833,
-      "Y": "150711",
-      "Z": "120120"
-    },
-    {
-      "node_id": "219120",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": 874.677,
-      "Y": "150711",
-      "Z": "120120"
-    },
-    {
-      "node_id": "219310",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": 546.152,
-      "Y": "150911",
-      "Z": "120120"
-    },
-    {
-      "node_id": "219320",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": 882.661,
-      "Y": "150911",
-      "Z": "120120"
-    },
-    {
-      "node_id": "229110",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": 551.177,
-      "Y": "150713",
-      "Z": "120122"
-    },
-    {
-      "node_id": "229120",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": 886.102,
-      "Y": "150713",
-      "Z": "120122"
-    },
-    {
-      "node_id": "239110",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": 578.182,
-      "Y": "150911",
-      "Z": "120120"
-    },
-    {
-      "node_id": "239120",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": 936.335,
-      "Y": "150911",
-      "Z": "120120"
-    },
-    {
       "node_id": "30120",
       "node_type": 11,
-      "symmetry_type": 4,
-      "X": 1367.668,
-      "Y": -140.898,
-      "Z": 2996.8
+      "symmetry_type": 2,
+      "X": 2747.787,
+      "Y": -0.0,
+      "Z": 1200.0
     },
     {
       "node_id": "319110",
       "node_type": 12,
-      "symmetry_type": 4,
-      "X": 621.916,
-      "Y": "161211",
+      "symmetry_type": 2,
+      "X": 1106.789,
+      "Y": "111511",
       "Z": "130120"
     },
     {
       "node_id": "319120",
       "node_type": 12,
-      "symmetry_type": 4,
-      "X": 980.685,
-      "Y": "161211",
+      "symmetry_type": 2,
+      "X": 1926.835,
+      "Y": "111511",
       "Z": "130120"
     },
     {
       "node_id": "319310",
       "node_type": 12,
-      "symmetry_type": 4,
-      "X": 621.758,
-      "Y": "150221",
+      "symmetry_type": 2,
+      "X": 1061.034,
+      "Y": "112011",
       "Z": "130120"
     },
     {
       "node_id": "319320",
       "node_type": 12,
-      "symmetry_type": 4,
-      "X": 981.639,
-      "Y": "150221",
+      "symmetry_type": 2,
+      "X": 1902.72,
+      "Y": "112011",
       "Z": "130120"
     },
     {
       "node_id": "329110",
       "node_type": 12,
-      "symmetry_type": 4,
-      "X": 635.158,
-      "Y": "161213",
+      "symmetry_type": 2,
+      "X": 1052.442,
+      "Y": "111513",
       "Z": "130122"
     },
     {
       "node_id": "329120",
       "node_type": 12,
-      "symmetry_type": 4,
-      "X": 979.153,
-      "Y": "161213",
+      "symmetry_type": 2,
+      "X": 1830.386,
+      "Y": "111513",
       "Z": "130122"
     },
     {
       "node_id": "339110",
       "node_type": 12,
-      "symmetry_type": 4,
-      "X": 658.859,
-      "Y": "150221",
+      "symmetry_type": 2,
+      "X": 1098.1,
+      "Y": "112011",
       "Z": "130120"
     },
     {
       "node_id": "339120",
       "node_type": 12,
-      "symmetry_type": 4,
-      "X": 1031.286,
-      "Y": "150221",
+      "symmetry_type": 2,
+      "X": 1921.768,
+      "Y": "112011",
       "Z": "130120"
     },
     {
       "node_id": "40120",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": 1483.399,
-      "Y": -198.924,
-      "Z": 4580.95
+      "X": 3035.635,
+      "Y": -355.875,
+      "Z": 5719.259
     },
     {
       "node_id": "419110",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": 725.481,
-      "Y": "160511",
-      "Z": "140120"
-    },
-    {
-      "node_id": "419120",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": 1082.286,
-      "Y": "160511",
+      "X": 1855.016,
+      "Y": "120811",
       "Z": "140120"
     },
     {
       "node_id": "419310",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": 703.62,
-      "Y": "160711",
-      "Z": "140120"
-    },
-    {
-      "node_id": "419320",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": 1070.191,
-      "Y": "160711",
+      "X": 1781.522,
+      "Y": "122011",
       "Z": "140120"
     },
     {
       "node_id": "429110",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": 716.52,
-      "Y": "160513",
-      "Z": "140122"
-    },
-    {
-      "node_id": "429120",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": 1086.844,
-      "Y": "160513",
+      "X": 1782.559,
+      "Y": "120813",
       "Z": "140122"
     },
     {
       "node_id": "439110",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": 735.514,
-      "Y": "160711",
+      "X": 1838.341,
+      "Y": "122011",
       "Z": "140120"
     },
     {
-      "node_id": "439120",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": 1131.069,
-      "Y": "160711",
-      "Z": "140120"
-    },
-    {
-      "node_id": "50210",
+      "node_id": "10110",
       "node_type": 11,
-      "X": -187.5,
-      "Y": -187.5,
+      "X": -178.375,
+      "Y": -178.375,
       "Z": 0.0,
       "symmetry_type": 4
     },
     {
-      "node_id": "50220",
+      "node_id": "10120",
       "node_type": 11,
-      "X": -308.5,
-      "Y": -308.5,
-      "Z": 2691.0,
+      "X": -418.125,
+      "Y": -418.125,
+      "Z": 2700.0,
       "symmetry_type": 4
     },
     {
-      "node_id": "50710",
+      "node_id": "11510",
       "node_type": 11,
-      "X": -255.464,
-      "Y": -255.464,
-      "Z": 1511.5,
+      "X": -284.931,
+      "Y": -284.931,
+      "Z": 1200.0,
       "symmetry_type": 4
     },
     {
-      "node_id": "50910",
+      "node_id": "12010",
       "node_type": 11,
-      "X": -241.772,
-      "Y": -241.772,
-      "Z": 1207.0,
+      "X": -231.653,
+      "Y": -231.653,
+      "Z": 600.0,
       "symmetry_type": 4
     },
     {
-      "node_id": "51410",
-      "node_type": 11,
-      "X": -201.192,
-      "Y": -201.192,
-      "Z": 304.5,
+      "node_id": "F11110",
+      "node_type": 12,
+      "X": "110110",
+      "Y": "110120",
+      "Z": 1950.034,
       "symmetry_type": 4
     },
     {
-      "node_id": "F50310",
-      "node_type": 12,
-      "X": "150210",
-      "Y": "150220",
-      "Z": 2090.001,
+      "node_id": "F10910",
+      "node_type": 11,
+      "X": 0.0,
+      "Y": -418.125,
+      "Z": 2700.0,
       "symmetry_type": 4
     },
     {
-      "node_id": "F51010",
+      "node_id": "F10920",
       "node_type": 12,
-      "X": "150210",
-      "Y": "150220",
-      "Z": 755.002,
+      "X": "-0.116",
+      "Y": "1F11110",
+      "Z": "110121",
       "symmetry_type": 4
     },
     {
-      "node_id": "F51710",
-      "node_type": 12,
-      "X": "1F50310",
-      "Y": "150221",
-      "Z": 2557.0,
+      "node_id": "20120",
+      "node_type": 11,
+      "X": -694.023,
+      "Y": -694.023,
+      "Z": 6029.045,
       "symmetry_type": 4
     },
     {
-      "node_id": "F51720",
-      "node_type": 12,
-      "X": "150211",
-      "Y": "150221",
-      "Z": 2372.015,
+      "node_id": "20810",
+      "node_type": 11,
+      "X": -668.349,
+      "Y": -668.349,
+      "Z": 5719.259,
       "symmetry_type": 4
     },
     {
-      "node_id": "F519110",
-      "node_type": 12,
-      "X": "150220",
-      "Y": "1F50311",
-      "Z": 2235.0,
+      "node_id": "22010",
+      "node_type": 11,
+      "X": -568.183,
+      "Y": -568.183,
+      "Z": 4510.631,
       "symmetry_type": 4
     },
     {
-      "node_id": "F52210",
+      "node_id": "F212220",
       "node_type": 12,
-      "X": "150710",
-      "Y": "1F50311",
-      "Z": 1959.0,
+      "X": "110121",
+      "Y": "120121",
+      "Z": 4689.381,
       "symmetry_type": 4
     },
     {
-      "node_id": "F52220",
+      "node_id": "F221120",
       "node_type": 12,
-      "X": "150211",
-      "Y": "150221",
-      "Z": 1798.007,
+      "X": "110121",
+      "Y": "120121",
+      "Z": 3694.077,
       "symmetry_type": 4
     },
     {
-      "node_id": "F524110",
+      "node_id": "F21110",
       "node_type": 12,
-      "X": "1F50310",
-      "Y": "150711",
-      "Z": 1645.0,
+      "X": "-23.176",
+      "Y": "120810",
+      "Z": "120811",
       "symmetry_type": 4
     },
     {
-      "node_id": "R51720",
+      "node_id": "F21120",
       "node_type": 12,
-      "X": "1F50311",
-      "Y": "150223",
-      "Z": 2558.0,
+      "X": "122010",
+      "Y": "120121",
+      "Z": 5204.741,
       "symmetry_type": 4
     },
     {
-      "node_id": "R519110",
+      "node_id": "F21310",
       "node_type": 12,
-      "X": "1F50313",
-      "Y": "150221",
-      "Z": 2236.0,
+      "X": "110120",
+      "Y": "120120",
+      "Z": 5116.624,
       "symmetry_type": 4
     },
     {
-      "node_id": "R52220",
+      "node_id": "F21420",
       "node_type": 12,
-      "X": "150711",
-      "Y": "1F50313",
-      "Z": 1960.0,
+      "X": "110121",
+      "Y": "120121",
+      "Z": 5351.6,
       "symmetry_type": 4
     },
     {
-      "node_id": "R524110",
+      "node_id": "R21110",
       "node_type": 12,
-      "X": "150713",
-      "Y": "1F50311",
-      "Z": 1647.0,
+      "X": "122011",
+      "Y": "1.273",
+      "Z": "120813",
       "symmetry_type": 4
     },
     {
-      "node_id": "60220",
-      "node_type": 11,
-      "X": -429.017,
-      "Y": -429.017,
-      "Z": 5375.062,
+      "node_id": "R21120",
+      "node_type": 12,
+      "X": "120811",
+      "Y": "-0.618",
+      "Z": "120813",
       "symmetry_type": 4
     },
     {
-      "node_id": "60510",
+      "node_id": "140110",
       "node_type": 11,
-      "X": -393.361,
-      "Y": -393.361,
-      "Z": 4580.95,
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "60710",
-      "node_type": 11,
-      "X": -377.316,
-      "Y": -377.316,
-      "Z": 4223.611,
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "61210",
-      "node_type": 11,
-      "X": -322.231,
-      "Y": -322.231,
-      "Z": 2996.8,
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "F606120",
-      "node_type": 12,
-      "X": "-0.48",
-      "Y": "160510",
-      "Z": "160511",
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "F60810",
-      "node_type": 12,
-      "X": "150220",
-      "Y": "160220",
-      "Z": 3631.527,
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "F613120",
-      "node_type": 12,
-      "X": "-0.48",
-      "Y": "161210",
-      "Z": "161211",
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "F61510",
-      "node_type": 12,
-      "X": "236.94",
-      "Y": "160510",
-      "Z": "160221",
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "F61520",
-      "node_type": 12,
-      "X": "150221",
-      "Y": "160221",
-      "Z": 4980.981,
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "F617110",
-      "node_type": 12,
-      "X": "196.7",
-      "Y": "160220",
-      "Z": "160511",
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "F620120",
-      "node_type": 12,
-      "X": "-189.612",
-      "Y": "160710",
-      "Z": "1F606120",
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "F620210",
-      "node_type": 12,
-      "X": "189.657",
-      "Y": "1F606120",
-      "Z": "160711",
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "F62110",
-      "node_type": 12,
-      "X": "212.796",
-      "Y": "1F60810",
-      "Z": "160711",
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "F62120",
-      "node_type": 12,
-      "X": "150221",
-      "Y": "160221",
-      "Z": 3934.257,
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "F623110",
-      "node_type": 12,
-      "X": "175.573",
-      "Y": "160710",
-      "Z": "1F60811",
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "F62610",
-      "node_type": 12,
-      "X": "198.712",
-      "Y": "161210",
-      "Z": "1F60811",
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "F62620",
-      "node_type": 12,
-      "X": "150221",
-      "Y": "160221",
-      "Z": 3327.432,
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "F628120",
-      "node_type": 12,
-      "X": "-162.45",
-      "Y": "161210",
-      "Z": "1F60811",
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "F631120",
-      "node_type": 12,
-      "X": "-155.407",
-      "Y": "150220",
-      "Z": "1F613120",
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "F631210",
-      "node_type": 12,
-      "X": "154.447",
-      "Y": "1F613120",
-      "Z": "150221",
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "R645120",
-      "node_type": 12,
-      "X": "160511",
-      "Y": "-0.48",
-      "Z": "160513",
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "R648120",
-      "node_type": 12,
-      "X": "161211",
-      "Y": "-0.48",
-      "Z": "161213",
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "R61520",
-      "node_type": 12,
-      "X": "160511",
-      "Y": "242.976",
-      "Z": "160223",
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "R617110",
-      "node_type": 12,
-      "X": "160511",
-      "Y": "-201.684",
-      "Z": "160223",
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "R62120",
-      "node_type": 12,
-      "X": "1F60811",
-      "Y": "218.832",
-      "Z": "160713",
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "R623110",
-      "node_type": 12,
-      "X": "1F60813",
-      "Y": "179.597",
-      "Z": "160711",
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "R62620",
-      "node_type": 12,
-      "X": "161211",
-      "Y": "203.742",
-      "Z": "1F60813",
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "R628110",
-      "node_type": 12,
-      "X": "161213",
-      "Y": "166.519",
-      "Z": "1F60811",
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "R650110",
-      "node_type": 12,
-      "X": "160713",
-      "Y": "193.681",
-      "Z": "1R645120",
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "R650210",
-      "node_type": 12,
-      "X": "160711",
-      "Y": "-193.636",
-      "Z": "1R645120",
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "R651110",
-      "node_type": 12,
-      "X": "150221",
-      "Y": "-158.426",
-      "Z": "1R648120",
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "R651210",
-      "node_type": 12,
-      "X": "150223",
-      "Y": "158.471",
-      "Z": "1R648120",
-      "symmetry_type": 4
-    },
-    {
-      "node_id": "70110",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": 429.085,
-      "Y": -429.085,
-      "Z": 5375.631
-    },
-    {
-      "node_id": "70120",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": 613.102,
-      "Y": -613.102,
-      "Z": 6911.301
-    },
-    {
-      "node_id": "70210",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -429.085,
-      "Y": -429.085,
-      "Z": 5375.631
-    },
-    {
-      "node_id": "70220",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -613.102,
-      "Y": -613.102,
-      "Z": 6911.301
-    },
-    {
-      "node_id": "70410",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "170210",
-      "Y": "170220",
-      "Z": 6911.301
-    },
-    {
-      "node_id": "70420",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "170110",
-      "Y": "170120",
-      "Z": 5911.807
-    },
-    {
-      "node_id": "70430",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -613.102,
-      "Y": 613.102,
-      "Z": 6911.301
-    },
-    {
-      "node_id": "70440",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -493.334,
-      "Y": -493.334,
-      "Z": 5911.807
-    },
-    {
-      "node_id": "70510",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "170210",
-      "Y": "170220",
-      "Z": 5911.807
-    },
-    {
-      "node_id": "70520",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "170110",
-      "Y": "170120",
-      "Z": 6911.87
-    },
-    {
-      "node_id": "70530",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -493.334,
-      "Y": 493.334,
-      "Z": 5911.807
-    },
-    {
-      "node_id": "70540",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -613.17,
-      "Y": -613.17,
-      "Z": 6911.87
-    },
-    {
-      "node_id": "70610",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": -0.287,
-      "Y": "170810",
-      "Z": "170820"
-    },
-    {
-      "node_id": "70620",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "170110",
-      "Y": "170120",
-      "Z": 5911.807
-    },
-    {
-      "node_id": "70630",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -430.927,
-      "Y": 0.287,
-      "Z": 5390.999
-    },
-    {
-      "node_id": "70640",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -493.334,
-      "Y": -493.334,
-      "Z": 5911.807
-    },
-    {
-      "node_id": "70710",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "170210",
-      "Y": "170220",
-      "Z": 5911.807
-    },
-    {
-      "node_id": "70720",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": -0.287,
-      "Y": "170810",
-      "Z": "170820"
-    },
-    {
-      "node_id": "70730",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -493.334,
-      "Y": 493.334,
-      "Z": 5911.807
-    },
-    {
-      "node_id": "70740",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -430.927,
-      "Y": 0.287,
-      "Z": 5390.999
-    },
-    {
-      "node_id": "70810",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "170210",
-      "Y": "170220",
-      "Z": 5390.999
-    },
-    {
-      "node_id": "70820",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "170110",
-      "Y": "170120",
-      "Z": 5390.999
-    },
-    {
-      "node_id": "70910",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "170510",
-      "Y": "170520",
-      "Z": 6655.166
-    },
-    {
-      "node_id": "70920",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "170110",
-      "Y": "170120",
-      "Z": 6411.554
-    },
-    {
-      "node_id": "70930",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -582.41,
-      "Y": -329.144,
-      "Z": 6655.166
-    },
-    {
-      "node_id": "70940",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -553.218,
-      "Y": -553.218,
-      "Z": 6411.554
-    },
-    {
-      "node_id": "71010",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "170210",
-      "Y": "170220",
-      "Z": 6411.554
-    },
-    {
-      "node_id": "71020",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "170410",
-      "Y": "170420",
-      "Z": 6655.166
-    },
-    {
-      "node_id": "71030",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -553.218,
-      "Y": 553.218,
-      "Z": 6411.554
-    },
-    {
-      "node_id": "71040",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -582.41,
-      "Y": 329.562,
-      "Z": 6655.166
-    },
-    {
-      "node_id": "110110",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": 613.641,
-      "Y": -613.641,
-      "Z": 6911.395
-    },
-    {
-      "node_id": "110120",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": 1145.518,
-      "Y": -1145.518,
-      "Z": 8448.151
-    },
-    {
-      "node_id": "110210",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -613.641,
-      "Y": -613.641,
-      "Z": 6911.395
-    },
-    {
-      "node_id": "110220",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -1145.518,
-      "Y": -1145.518,
-      "Z": 8448.151
-    },
-    {
-      "node_id": "110410",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110210",
-      "Y": "1110220",
-      "Z": 8448.151
-    },
-    {
-      "node_id": "110420",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110110",
-      "Y": "1110120",
-      "Z": 8448.151
-    },
-    {
-      "node_id": "110510",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110210",
-      "Y": "1110220",
-      "Z": 7886.382
-    },
-    {
-      "node_id": "110520",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110110",
-      "Y": "1110120",
-      "Z": 8448.151
-    },
-    {
-      "node_id": "110530",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -951.088,
-      "Y": 951.088,
-      "Z": 7886.382
-    },
-    {
-      "node_id": "110540",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -1145.518,
-      "Y": -1145.518,
-      "Z": 8448.151
-    },
-    {
-      "node_id": "110610",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110210",
-      "Y": "1110220",
-      "Z": 8448.151
-    },
-    {
-      "node_id": "110620",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110110",
-      "Y": "1110120",
-      "Z": 7886.382
-    },
-    {
-      "node_id": "110630",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -1145.518,
-      "Y": 1145.518,
-      "Z": 8448.151
-    },
-    {
-      "node_id": "110640",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -951.088,
-      "Y": -951.088,
-      "Z": 7886.382
-    },
-    {
-      "node_id": "110710",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110210",
-      "Y": "1110220",
-      "Z": 7378.683
-    },
-    {
-      "node_id": "110720",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110110",
-      "Y": "1110120",
-      "Z": 7886.382
-    },
-    {
-      "node_id": "110730",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -775.371,
-      "Y": 775.371,
-      "Z": 7378.683
-    },
-    {
-      "node_id": "110740",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -951.088,
-      "Y": -951.088,
-      "Z": 7886.382
-    },
-    {
-      "node_id": "110810",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110210",
-      "Y": "1110220",
-      "Z": 7886.382
-    },
-    {
-      "node_id": "110820",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110110",
-      "Y": "1110120",
-      "Z": 7378.683
-    },
-    {
-      "node_id": "110830",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -951.088,
-      "Y": 951.088,
-      "Z": 7886.382
-    },
-    {
-      "node_id": "110840",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -775.371,
-      "Y": -775.371,
-      "Z": 7378.683
-    },
-    {
-      "node_id": "110910",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110210",
-      "Y": "1110220",
-      "Z": 6911.395
-    },
-    {
-      "node_id": "110920",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110110",
-      "Y": "1110120",
-      "Z": 7378.683
-    },
-    {
-      "node_id": "110930",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -613.641,
-      "Y": 613.641,
-      "Z": 6911.395
-    },
-    {
-      "node_id": "110940",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -775.371,
-      "Y": -775.371,
-      "Z": 7378.683
-    },
-    {
-      "node_id": "111010",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110210",
-      "Y": "1110220",
-      "Z": 7378.683
-    },
-    {
-      "node_id": "111020",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110110",
-      "Y": "1110120",
-      "Z": 6911.395
-    },
-    {
-      "node_id": "111030",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -775.371,
-      "Y": 775.371,
-      "Z": 7378.683
-    },
-    {
-      "node_id": "111040",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -613.641,
-      "Y": -613.641,
-      "Z": 6911.395
-    },
-    {
-      "node_id": "111210",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110510",
-      "Y": "1110520",
-      "Z": 8294.475
-    },
-    {
-      "node_id": "111220",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110110",
-      "Y": "1110120",
-      "Z": 8073.638
-    },
-    {
-      "node_id": "111230",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -1092.331,
-      "Y": -571.978,
-      "Z": 8294.475
-    },
-    {
-      "node_id": "111240",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -1015.898,
-      "Y": -1015.898,
-      "Z": 8073.638
-    },
-    {
-      "node_id": "111310",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110210",
-      "Y": "1110220",
-      "Z": 8073.638
-    },
-    {
-      "node_id": "111320",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110610",
-      "Y": "1110620",
-      "Z": 8294.475
-    },
-    {
-      "node_id": "111330",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -1015.898,
-      "Y": 1015.898,
-      "Z": 8073.638
-    },
-    {
-      "node_id": "111340",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -1092.331,
-      "Y": 571.978,
-      "Z": 8294.475
-    },
-    {
-      "node_id": "111510",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110610",
-      "Y": "1110620",
-      "Z": 8013.875
-    },
-    {
-      "node_id": "111520",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110110",
-      "Y": "1110120",
-      "Z": 8073.638
-    },
-    {
-      "node_id": "111530",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -995.214,
-      "Y": -475.262,
-      "Z": 8013.875
-    },
-    {
-      "node_id": "111540",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -1015.898,
-      "Y": -1015.898,
-      "Z": 8073.638
-    },
-    {
-      "node_id": "111610",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110210",
-      "Y": "1110220",
-      "Z": 8073.638
-    },
-    {
-      "node_id": "111620",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110510",
-      "Y": "1110520",
-      "Z": 8013.875
-    },
-    {
-      "node_id": "111630",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -1015.898,
-      "Y": 1015.898,
-      "Z": 8073.638
-    },
-    {
-      "node_id": "111640",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -995.214,
-      "Y": 475.262,
-      "Z": 8013.875
-    },
-    {
-      "node_id": "111810",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110710",
-      "Y": "1110720",
-      "Z": 7746.935
-    },
-    {
-      "node_id": "111820",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110110",
-      "Y": "1110120",
-      "Z": 7548.295
-    },
-    {
-      "node_id": "111830",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -902.825,
-      "Y": -476.891,
-      "Z": 7746.935
-    },
-    {
-      "node_id": "111840",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -834.075,
-      "Y": -834.075,
-      "Z": 7548.295
-    },
-    {
-      "node_id": "111910",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110210",
-      "Y": "1110220",
-      "Z": 7548.295
-    },
-    {
-      "node_id": "111920",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110810",
-      "Y": "1110820",
-      "Z": 7746.935
-    },
-    {
-      "node_id": "111930",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -834.075,
-      "Y": 834.075,
-      "Z": 7548.295
-    },
-    {
-      "node_id": "111940",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -902.825,
-      "Y": 476.891,
-      "Z": 7746.935
-    },
-    {
-      "node_id": "112110",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110810",
-      "Y": "1110820",
-      "Z": 7493.086
-    },
-    {
-      "node_id": "112120",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110110",
-      "Y": "1110120",
-      "Z": 7548.295
-    },
-    {
-      "node_id": "112130",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -814.966,
-      "Y": -386.338,
-      "Z": 7493.086
-    },
-    {
-      "node_id": "112140",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -834.075,
-      "Y": -834.075,
-      "Z": 7548.295
-    },
-    {
-      "node_id": "112210",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110210",
-      "Y": "1110220",
-      "Z": 7548.295
-    },
-    {
-      "node_id": "112220",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110710",
-      "Y": "1110720",
-      "Z": 7493.086
-    },
-    {
-      "node_id": "112230",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -834.075,
-      "Y": 834.075,
-      "Z": 7548.295
-    },
-    {
-      "node_id": "112240",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -814.966,
-      "Y": 386.338,
-      "Z": 7493.086
-    },
-    {
-      "node_id": "112310",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110910",
-      "Y": "1110920",
-      "Z": 7255.742
-    },
-    {
-      "node_id": "112320",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110110",
-      "Y": "1110120",
-      "Z": 7144.754
-    },
-    {
-      "node_id": "112330",
-      "node_type": 11,
       "symmetry_type": 4,
-      "X": -732.821,
-      "Y": -409.93,
-      "Z": 7255.742
+      "X": -694.023,
+      "Y": -694.023,
+      "Z": 6029.045
     },
     {
-      "node_id": "112340",
+      "node_id": "140120",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -694.408,
-      "Y": -694.408,
-      "Z": 7144.754
+      "X": -855.13,
+      "Y": -855.13,
+      "Z": 7806.58
     },
     {
-      "node_id": "112410",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110210",
-      "Y": "1110220",
-      "Z": 7144.754
-    },
-    {
-      "node_id": "112420",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1111010",
-      "Y": "1111020",
-      "Z": 7255.742
-    },
-    {
-      "node_id": "112430",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -694.408,
-      "Y": 694.408,
-      "Z": 7144.754
-    },
-    {
-      "node_id": "112440",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -732.821,
-      "Y": 409.93,
-      "Z": 7255.742
-    },
-    {
-      "node_id": "112610",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1111010",
-      "Y": "1111020",
-      "Z": 7014.415
-    },
-    {
-      "node_id": "112620",
-      "node_type": 12,
-      "symmetry_type": 4,
-      "X": "1110110",
-      "Y": "1110120",
-      "Z": 7144.754
-    },
-    {
-      "node_id": "112630",
+      "node_id": "140210",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -649.296,
-      "Y": -307.416,
-      "Z": 7014.415
+      "X": 694.023,
+      "Y": -694.023,
+      "Z": 6029.045
     },
     {
-      "node_id": "112640",
+      "node_id": "140220",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -694.408,
-      "Y": -694.408,
-      "Z": 7144.754
+      "X": 855.13,
+      "Y": -855.13,
+      "Z": 7806.58
     },
     {
-      "node_id": "112710",
+      "node_id": "140710",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "1110210",
-      "Y": "1110220",
-      "Z": 7144.754
+      "X": "1140110",
+      "Y": "1140120",
+      "Z": 7403.469
     },
     {
-      "node_id": "112720",
+      "node_id": "140720",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "1110910",
-      "Y": "1110920",
-      "Z": 7014.415
+      "X": "11403210",
+      "Y": "11403220",
+      "Z": 7193.294
     },
     {
-      "node_id": "112730",
+      "node_id": "140730",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -694.408,
-      "Y": 694.408,
-      "Z": 7144.754
+      "X": -818.594,
+      "Y": 818.594,
+      "Z": 7403.469
     },
     {
-      "node_id": "112740",
+      "node_id": "140740",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -649.296,
-      "Y": 307.416,
-      "Z": 7014.415
+      "X": -799.544,
+      "Y": 390.264,
+      "Z": 7193.294
     },
     {
-      "node_id": "711110",
+      "node_id": "140810",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "170410",
-      "Y": "170420",
-      "Z": 6634.676
+      "X": "11403110",
+      "Y": "11403120",
+      "Z": 7193.294
     },
     {
-      "node_id": "711120",
+      "node_id": "140820",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "170510",
-      "Y": "170520",
-      "Z": 6134.929
+      "X": "1140210",
+      "Y": "1140220",
+      "Z": 7403.469
     },
     {
-      "node_id": "711130",
+      "node_id": "140830",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -579.954,
-      "Y": 306.879,
-      "Z": 6634.676
+      "X": -799.544,
+      "Y": -390.264,
+      "Z": 7193.294
     },
     {
-      "node_id": "711140",
+      "node_id": "140840",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -520.07,
-      "Y": 246.464,
-      "Z": 6134.929
+      "X": -818.594,
+      "Y": -818.594,
+      "Z": 7403.469
     },
     {
-      "node_id": "711210",
+      "node_id": "141210",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "170410",
-      "Y": "170420",
-      "Z": 6134.929
+      "X": "1140110",
+      "Y": "1140120",
+      "Z": 6597.246
     },
     {
-      "node_id": "711220",
+      "node_id": "141220",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "170510",
-      "Y": "170520",
-      "Z": 6634.676
+      "X": -354.501,
+      "Y": "1141510",
+      "Z": "1141520"
     },
     {
-      "node_id": "711230",
+      "node_id": "141230",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -520.07,
-      "Y": -246.339,
-      "Z": 6134.929
+      "X": -745.522,
+      "Y": 745.522,
+      "Z": 6597.246
     },
     {
-      "node_id": "711240",
+      "node_id": "141240",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -579.954,
-      "Y": -306.472,
-      "Z": 6634.676
+      "X": -708.986,
+      "Y": 354.501,
+      "Z": 6194.135
     },
     {
-      "node_id": "712110",
+      "node_id": "141310",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "170210",
-      "Y": "170220",
-      "Z": 6411.554
+      "X": 354.501,
+      "Y": "1141510",
+      "Z": "1141520"
     },
     {
-      "node_id": "712120",
+      "node_id": "141320",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "170510",
-      "Y": "170520",
-      "Z": 6134.929
+      "X": "1140210",
+      "Y": "1140220",
+      "Z": 6597.246
     },
     {
-      "node_id": "712130",
+      "node_id": "141330",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -553.218,
-      "Y": 553.218,
-      "Z": 6411.554
+      "X": -708.986,
+      "Y": -354.501,
+      "Z": 6194.135
     },
     {
-      "node_id": "712140",
+      "node_id": "141340",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -520.07,
-      "Y": 246.464,
-      "Z": 6134.929
+      "X": -745.522,
+      "Y": -745.522,
+      "Z": 6597.246
     },
     {
-      "node_id": "712210",
+      "node_id": "141510",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "170410",
-      "Y": "170420",
-      "Z": 6134.929
+      "X": "1140110",
+      "Y": "1140120",
+      "Z": 6194.135
     },
     {
-      "node_id": "712220",
+      "node_id": "141520",
       "node_type": 12,
-      "symmetry_type": 4,
-      "X": "170110",
-      "Y": "170120",
-      "Z": 6411.554
-    },
-    {
-      "node_id": "712230",
-      "node_type": 11,
-      "symmetry_type": 4,
-      "X": -520.07,
-      "Y": -246.339,
-      "Z": 6134.929
-    },
-    {
-      "node_id": "712240",
-      "node_type": 11,
       "symmetry_type": 4,
-      "X": -553.218,
-      "Y": -553.218,
-      "Z": 6411.554
+      "X": "1140210",
+      "Y": "1140220",
+      "Z": 6194.135
     },
     {
-      "node_id": "713110",
+      "node_id": "1403110",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "170210",
-      "Y": "170220",
-      "Z": 5375.062
+      "X": "1140110",
+      "Y": "1140120",
+      "Z": 7806.58
     },
     {
-      "node_id": "713120",
+      "node_id": "1403120",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "170710",
-      "Y": "170720",
-      "Z": 5651.688
+      "X": "1140210",
+      "Y": "1140220",
+      "Z": 7000.358
     },
     {
-      "node_id": "713130",
+      "node_id": "1403130",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -429.017,
-      "Y": 429.017,
-      "Z": 5375.062
+      "X": -855.13,
+      "Y": 855.13,
+      "Z": 7806.58
     },
     {
-      "node_id": "713140",
+      "node_id": "1403140",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -462.165,
-      "Y": 247.08,
-      "Z": 5651.688
+      "X": -782.058,
+      "Y": -782.058,
+      "Z": 7000.358
     },
     {
-      "node_id": "713210",
+      "node_id": "1403210",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "170610",
-      "Y": "170620",
-      "Z": 5651.688
+      "X": "1140110",
+      "Y": "1140120",
+      "Z": 7000.358
     },
     {
-      "node_id": "713220",
+      "node_id": "1403220",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "170110",
-      "Y": "170120",
-      "Z": 5375.062
+      "X": "1140210",
+      "Y": "1140220",
+      "Z": 7806.58
     },
     {
-      "node_id": "713230",
+      "node_id": "1403230",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -462.165,
-      "Y": -246.794,
-      "Z": 5651.688
+      "X": -782.058,
+      "Y": 782.058,
+      "Z": 7000.358
     },
     {
-      "node_id": "713240",
+      "node_id": "1403240",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -429.017,
-      "Y": -429.017,
-      "Z": 5375.062
+      "X": -855.13,
+      "Y": -855.13,
+      "Z": 7806.58
     },
     {
-      "node_id": "1111110",
+      "node_id": "1405110",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "1110510",
-      "Y": "1110520",
-      "Z": 8301.306
+      "X": "1140110",
+      "Y": "1140120",
+      "Z": 7403.469
     },
     {
-      "node_id": "1111120",
+      "node_id": "1405120",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "1110110",
-      "Y": "1110120",
-      "Z": 8260.895
+      "X": "11403110",
+      "Y": "11403120",
+      "Z": 7600.383
     },
     {
-      "node_id": "1111130",
+      "node_id": "1405130",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -1094.695,
-      "Y": -597.47,
-      "Z": 8301.306
+      "X": -818.594,
+      "Y": 818.594,
+      "Z": 7403.469
     },
     {
-      "node_id": "1111140",
+      "node_id": "1405140",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -1080.708,
-      "Y": -1080.708,
-      "Z": 8260.895
+      "X": -836.441,
+      "Y": 436.407,
+      "Z": 7600.383
     },
     {
-      "node_id": "1111210",
+      "node_id": "1405210",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "1110210",
-      "Y": "1110220",
-      "Z": 8260.895
+      "X": "11403210",
+      "Y": "11403220",
+      "Z": 7600.383
     },
     {
-      "node_id": "1111220",
+      "node_id": "1405220",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "1110610",
-      "Y": "1110620",
-      "Z": 8301.306
+      "X": "1140210",
+      "Y": "1140220",
+      "Z": 7403.469
     },
     {
-      "node_id": "1111230",
+      "node_id": "1405230",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -1080.708,
-      "Y": 1080.708,
-      "Z": 8260.895
+      "X": -836.441,
+      "Y": -436.407,
+      "Z": 7600.383
     },
     {
-      "node_id": "1111240",
+      "node_id": "1405240",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -1094.695,
-      "Y": 597.47,
-      "Z": 8301.306
+      "X": -818.594,
+      "Y": -818.594,
+      "Z": 7403.469
     },
     {
-      "node_id": "1114110",
+      "node_id": "1406110",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "1110610",
-      "Y": "1110620",
-      "Z": 8013.875
+      "X": "11403110",
+      "Y": "11403120",
+      "Z": 7600.383
     },
     {
-      "node_id": "1114120",
+      "node_id": "1406120",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "1110510",
-      "Y": "1110520",
-      "Z": 8288.215
+      "X": "11403210",
+      "Y": "11403220",
+      "Z": 7193.294
     },
     {
-      "node_id": "1114130",
+      "node_id": "1406130",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -995.214,
-      "Y": -475.262,
-      "Z": 8013.875
+      "X": -836.441,
+      "Y": 436.407,
+      "Z": 7600.383
     },
     {
-      "node_id": "1114140",
+      "node_id": "1406140",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -1090.164,
-      "Y": -548.613,
-      "Z": 8288.215
+      "X": -799.544,
+      "Y": 390.264,
+      "Z": 7193.294
     },
     {
-      "node_id": "1114210",
+      "node_id": "1406210",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "1110610",
-      "Y": "1110620",
-      "Z": 8288.215
+      "X": "11403110",
+      "Y": "11403120",
+      "Z": 7193.294
     },
     {
-      "node_id": "1114220",
+      "node_id": "1406220",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "1110510",
-      "Y": "1110520",
-      "Z": 8013.875
+      "X": "11403210",
+      "Y": "11403220",
+      "Z": 7600.383
     },
     {
-      "node_id": "1114230",
+      "node_id": "1406230",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -1090.164,
-      "Y": 548.613,
-      "Z": 8288.215
+      "X": -799.544,
+      "Y": -390.264,
+      "Z": 7193.294
     },
     {
-      "node_id": "1114240",
+      "node_id": "1406240",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -995.214,
-      "Y": 475.262,
-      "Z": 8013.875
+      "X": -836.441,
+      "Y": -436.407,
+      "Z": 7600.383
     },
     {
-      "node_id": "1117110",
+      "node_id": "1406310",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "1110710",
-      "Y": "1110720",
-      "Z": 7753.765
+      "X": 354.501,
+      "Y": "1141510",
+      "Z": "1141520"
     },
     {
-      "node_id": "1117120",
+      "node_id": "1406320",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "1110110",
-      "Y": "1110120",
-      "Z": 7717.338
+      "X": "11410110",
+      "Y": "11410120",
+      "Z": 6794.161
     },
     {
-      "node_id": "1117130",
+      "node_id": "1406330",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -905.189,
-      "Y": -500.116,
-      "Z": 7753.765
+      "X": -708.986,
+      "Y": -354.501,
+      "Z": 6194.135
     },
     {
-      "node_id": "1117140",
+      "node_id": "1406340",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -892.581,
-      "Y": -892.581,
-      "Z": 7717.338
+      "X": -763.369,
+      "Y": -400.713,
+      "Z": 6794.161
     },
     {
-      "node_id": "1117210",
+      "node_id": "1406410",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "1110210",
-      "Y": "1110220",
-      "Z": 7717.338
+      "X": "11410210",
+      "Y": "11410220",
+      "Z": 6794.161
     },
     {
-      "node_id": "1117220",
+      "node_id": "1406420",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "1110810",
-      "Y": "1110820",
-      "Z": 7753.765
+      "X": -354.501,
+      "Y": "1141510",
+      "Z": "1141520"
     },
     {
-      "node_id": "1117230",
+      "node_id": "1406430",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -892.581,
-      "Y": 892.581,
-      "Z": 7717.338
+      "X": -763.369,
+      "Y": 400.713,
+      "Z": 6794.161
     },
     {
-      "node_id": "1117240",
+      "node_id": "1406440",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -905.189,
-      "Y": 500.116,
-      "Z": 7753.765
+      "X": -708.986,
+      "Y": 354.501,
+      "Z": 6194.135
     },
     {
-      "node_id": "1120110",
+      "node_id": "1410110",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "1110810",
-      "Y": "1110820",
-      "Z": 7493.086
+      "X": "1140110",
+      "Y": "1140120",
+      "Z": 6194.135
     },
     {
-      "node_id": "1120120",
+      "node_id": "1410120",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "1110710",
-      "Y": "1110720",
-      "Z": 7740.105
+      "X": "1140210",
+      "Y": "1140220",
+      "Z": 7000.358
     },
     {
-      "node_id": "1120130",
+      "node_id": "1410130",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -814.966,
-      "Y": -386.338,
-      "Z": 7493.086
+      "X": -708.986,
+      "Y": 708.986,
+      "Z": 6194.135
     },
     {
-      "node_id": "1120140",
+      "node_id": "1410140",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -900.461,
-      "Y": -453.666,
-      "Z": 7740.105
+      "X": -782.058,
+      "Y": -782.058,
+      "Z": 7000.358
     },
     {
-      "node_id": "1120210",
+      "node_id": "1410210",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "1110810",
-      "Y": "1110820",
-      "Z": 7740.105
+      "X": "1140110",
+      "Y": "1140120",
+      "Z": 7000.358
     },
     {
-      "node_id": "1120220",
+      "node_id": "1410220",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "1110710",
-      "Y": "1110720",
-      "Z": 7493.086
+      "X": "1140210",
+      "Y": "1140220",
+      "Z": 6194.135
     },
     {
-      "node_id": "1120230",
+      "node_id": "1410230",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -900.461,
-      "Y": 453.666,
-      "Z": 7740.105
+      "X": -782.058,
+      "Y": 782.058,
+      "Z": 7000.358
     },
     {
-      "node_id": "1120240",
+      "node_id": "1410240",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -814.966,
-      "Y": 386.338,
-      "Z": 7493.086
+      "X": -708.986,
+      "Y": -708.986,
+      "Z": 6194.135
     },
     {
-      "node_id": "1125110",
+      "node_id": "1411110",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "1111010",
-      "Y": "1111020",
-      "Z": 7014.415
+      "X": "11410110",
+      "Y": "11410120",
+      "Z": 6794.161
     },
     {
-      "node_id": "1125120",
+      "node_id": "1411120",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "1110910",
-      "Y": "1110920",
-      "Z": 7248.343
+      "X": "1140210",
+      "Y": "1140220",
+      "Z": 6597.246
     },
     {
-      "node_id": "1125130",
+      "node_id": "1411130",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -649.296,
-      "Y": -307.416,
-      "Z": 7014.415
+      "X": -763.369,
+      "Y": -400.713,
+      "Z": 6794.161
     },
     {
-      "node_id": "1125140",
+      "node_id": "1411140",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -730.26,
-      "Y": -387.936,
-      "Z": 7248.343
+      "X": -745.522,
+      "Y": -745.522,
+      "Z": 6597.246
     },
     {
-      "node_id": "1125210",
+      "node_id": "1411210",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "1111010",
-      "Y": "1111020",
-      "Z": 7248.343
+      "X": "1140110",
+      "Y": "1140120",
+      "Z": 6597.246
     },
     {
-      "node_id": "1125220",
+      "node_id": "1411220",
       "node_type": 12,
       "symmetry_type": 4,
-      "X": "1110910",
-      "Y": "1110920",
-      "Z": 7014.415
+      "X": "11410210",
+      "Y": "11410220",
+      "Z": 6794.161
     },
     {
-      "node_id": "1125230",
+      "node_id": "1411230",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -730.26,
-      "Y": 387.936,
-      "Z": 7248.343
+      "X": -745.522,
+      "Y": 745.522,
+      "Z": 6597.246
     },
     {
-      "node_id": "1125240",
+      "node_id": "1411240",
       "node_type": 11,
       "symmetry_type": 4,
-      "X": -649.296,
-      "Y": 307.416,
-      "Z": 7014.415
+      "X": -763.369,
+      "Y": 400.713,
+      "Z": 6794.161
     }
   ],
   "pinjie": [
     [
-      "50210",
+      "12011",
       [
-        -187.5,
-        -187.5,
-        0.0
+        231.653,
+        -231.653,
+        600.0
       ]
     ],
     [
-      "50211",
+      "11511",
       [
-        187.5,
-        -187.5,
-        0.0
+        284.931,
+        -284.931,
+        1200.0
       ]
     ],
     [
-      "51410",
+      "12011",
       [
-        -201.19175027870688,
-        -201.1917502787068,
-        304.5
+        -231.653,
+        -231.653,
+        600.0
       ]
     ],
     [
-      "51411",
+      "11511",
       [
-        201.19175027870688,
-        -201.1917502787068,
-        304.5
+        -284.931,
+        -284.931,
+        1200.0
       ]
     ],
     [
-      "50910",
+      "22011",
       [
-        -241.77238944630244,
-        -241.7723894463025,
-        1207.0
+        568.183,
+        -568.183,
+        4510.631
       ]
     ],
     [
-      "50911",
+      "20811",
       [
-        241.77238944630244,
-        -241.7723894463025,
-        1207.0
+        668.349,
+        -668.349,
+        5719.259
       ]
     ],
     [
-      "50710",
+      "22011",
       [
-        -255.46413972500932,
-        -255.4641397250093,
-        1511.5
+        -568.183,
+        -568.183,
+        4510.631
       ]
     ],
     [
-      "50711",
+      "20811",
       [
-        255.46413972500932,
-        -255.4641397250093,
-        1511.5
-      ]
-    ],
-    [
-      "50220",
-      [
-        -308.5,
-        -308.5,
-        2691.0
-      ]
-    ],
-    [
-      "50221",
-      [
-        308.5,
-        -308.5,
-        2691.0
-      ]
-    ],
-    [
-      "61210",
-      [
-        -322.23070940199534,
-        -322.2307094019953,
-        2996.799597157821
-      ]
-    ],
-    [
-      "61211",
-      [
-        322.2307094019951,
-        -322.2307094019953,
-        2996.799597157821
-      ]
-    ],
-    [
-      "60710",
-      [
-        -377.31579360612733,
-        -377.3157936061273,
-        4223.611414803627
-      ]
-    ],
-    [
-      "60711",
-      [
-        377.31579360612716,
-        -377.3157936061273,
-        4223.611414803627
-      ]
-    ],
-    [
-      "60510",
-      [
-        -393.36065904219265,
-        -393.36065904219254,
-        4580.950081230229
-      ]
-    ],
-    [
-      "60511",
-      [
-        393.3606590421924,
-        -393.36065904219254,
-        4580.950081230229
+        -668.349,
+        -668.349,
+        5719.259
       ]
     ]
   ]
